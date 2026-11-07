@@ -1,0 +1,9 @@
+{
+  "command": [
+    "code",
+    "--list-extensions"
+  ],
+  "returncode": 0,
+  "stdout": "catppuccin.catppuccin-vsc\nhaloscript.astyle-lsp-vscode\nkylinideteam.cmake-intellisence\nkylinideteam.cppdebug\nkylinideteam.kylin-clangd\nkylinideteam.kylin-cmake-tools\nkylinideteam.kylin-cpp-pack\nmathematic.vscode-latex\nms-python.debugpy\nms-python.python\nms-python.vscode-python-envs\nms-toolsai.jupyter\nms-toolsai.jupyter-keymap\nms-toolsai.jupyter-renderers\nms-toolsai.vscode-jupyter-cell-tags\nms-toolsai.vscode-jupyter-slideshow\noderwat.indent-rainbow\nopenai.chatgpt\nrust-lang.rust\nrust-lang.rust-analyzer\ntomoki1207.pdf\nxaberus.remote-oss\n",
+  "stderr": ""
+}

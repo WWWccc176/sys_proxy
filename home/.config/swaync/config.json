@@ -1,0 +1,64 @@
+{
+  "positionX": "right",
+  "positionY": "top",
+  "control-center-margin-top": 15,
+  "control-center-margin-bottom": 15,
+  "control-center-margin-right": 15,
+  "control-center-width": 380,
+  "fit-to-screen": false,
+  "layer": "overlay",
+  "control-center-layer": "overlay",
+  "cssPriority": "user",
+  "widgets": [
+    "title",
+    "dnd",
+    "buttons-grid",
+    "volume",
+    "backlight",
+    "mpris",
+    "notifications"
+  ],
+  "widget-config": {
+    "title": {
+      "text": "极客控制台",
+      "clear-all-button": true,
+      "button-text": "清空通知"
+    },
+    "dnd": {
+      "text": "勿扰模式"
+    },
+    "buttons-grid": {
+      "actions": [
+        {
+          "label": "",
+          "command": "nm-connection-editor"
+        },
+        {
+          "label": "",
+          "command": "blueman-manager"
+        },
+        {
+          "label": "󰂪",
+          "command": "gnome-clocks"
+        },
+        {
+          "label": "󰄉",
+          "command": "gnome-clocks"
+        },
+        {
+          "label": "󱎫",
+          "command": "gnome-clocks"
+        }
+      ]
+    },
+    "volume": {
+      "label": "󰕾 音量调节"
+    },
+    "backlight": {
+    "label": "󰃠 亮度调节",
+    "device": "nvidia_0",
+    "subsystem": "backlight",
+    "min": 1
+    }  
+  }
+}

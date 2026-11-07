@@ -1,0 +1,8 @@
+{
+  "command": [
+    "pipx",
+    "list",
+    "--short"
+  ],
+  "unavailable": "FileNotFoundError"
+}

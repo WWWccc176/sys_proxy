@@ -1,0 +1,10 @@
+{
+  "user": "xxxxxx",
+  "home": "/home/xxxxxx",
+  "uid": 1000,
+  "gid": 1000,
+  "hostname": "xxxxxx",
+  "architecture": "x86_64",
+  "timezone": "Asia/Shanghai",
+  "manjaro_branch": "unstable"
+}

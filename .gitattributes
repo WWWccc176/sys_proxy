@@ -1,0 +1,5 @@
+home/** -text
+system/** -text
+inventory/** text eol=lf
+metadata/** text eol=lf
+scripts/** text eol=lf

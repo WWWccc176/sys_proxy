@@ -1,0 +1,27 @@
+return {
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        tinymist = {
+          mason = false,
+          cmd = { "/usr/bin/tinymist" },
+          single_file_support = true,
+          settings = {
+            formatterMode = "typstyle",
+          },
+        },
+      },
+    },
+  },
+
+  {
+    "chomosuke/typst-preview.nvim",
+    opts = {
+      dependencies_bin = {
+        tinymist = "/usr/bin/tinymist",
+        websocat = "/usr/bin/websocat",
+      },
+    },
+  },
+}

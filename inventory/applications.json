@@ -1,0 +1,1415 @@
+[
+  {
+    "file": "/usr/share/applications/Singular-manual.desktop",
+    "Name": "Singular Manual",
+    "Exec": "",
+    "Type": "Link",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/Singular.desktop",
+    "Name": "Singular",
+    "Exec": "Singular",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Math;Science;Education;"
+  },
+  {
+    "file": "/usr/share/applications/Xmaxima.desktop",
+    "Name": "xmaxima",
+    "Exec": "xmaxima",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Education;Math;"
+  },
+  {
+    "file": "/usr/share/applications/application-utility.desktop",
+    "Name": "Manjaro Application Utility",
+    "Exec": "/usr/bin/manjaro-application-utility",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;"
+  },
+  {
+    "file": "/usr/share/applications/blueman-adapters.desktop",
+    "Name": "Bluetooth Adapters",
+    "Exec": "blueman-adapters",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "false",
+    "Categories": "X-XFCE;Settings;HardwareSettings;X-XFCE-SettingsDialog;GTK;"
+  },
+  {
+    "file": "/usr/share/applications/blueman-manager.desktop",
+    "Name": "Bluetooth Manager",
+    "Exec": "blueman-manager",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;GNOME;Settings;HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/calibre-ebook-edit.desktop",
+    "Name": "E-book editor",
+    "Exec": "ebook-edit --detach %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Office;WordProcessor"
+  },
+  {
+    "file": "/usr/share/applications/calibre-ebook-viewer.desktop",
+    "Name": "E-book viewer",
+    "Exec": "ebook-viewer --detach %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Office;Viewer;"
+  },
+  {
+    "file": "/usr/share/applications/calibre-gui.desktop",
+    "Name": "Calibre",
+    "Exec": "calibre --detach %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Office;"
+  },
+  {
+    "file": "/usr/share/applications/calibre-lrfviewer.desktop",
+    "Name": "LRF viewer",
+    "Exec": "lrfviewer %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Office;Viewer;"
+  },
+  {
+    "file": "/usr/share/applications/cartes-geo-handler.desktop",
+    "Name": "Cartes",
+    "Exec": "kde-geo-uri-handler --coordinate-template \"https://cartes.app/?geo=<URI>\" --query-template \"https://cartes.app/?geo=<URI>\" --fallback \"https://cartes.app\" %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/cmake-gui.desktop",
+    "Name": "CMake",
+    "Exec": "cmake-gui %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Development;Building;"
+  },
+  {
+    "file": "/usr/share/applications/code-oss-url-handler.desktop",
+    "Name": "Code - OSS - URL Handler",
+    "Exec": "code-oss --open-url %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Utility;TextEditor;Development;IDE;"
+  },
+  {
+    "file": "/usr/share/applications/code-oss.desktop",
+    "Name": "Code - OSS",
+    "Exec": "code-oss %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "TextEditor;Development;IDE;"
+  },
+  {
+    "file": "/usr/share/applications/code-url-handler.desktop",
+    "Name": "Code - OSS - URL Handler",
+    "Exec": "code-oss --open-url %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Utility;TextEditor;Development;IDE;"
+  },
+  {
+    "file": "/usr/share/applications/codex-desktop.desktop",
+    "Name": "ChatGPT Community",
+    "Exec": "env BAMF_DESKTOP_FILE_HINT=/usr/share/applications/codex-desktop.desktop CHROME_DESKTOP=codex-desktop.desktop /usr/bin/codex-desktop %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Development;"
+  },
+  {
+    "file": "/usr/share/applications/com.obsproject.Studio.desktop",
+    "Name": "OBS Studio",
+    "Exec": "obs",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;Recorder;"
+  },
+  {
+    "file": "/usr/share/applications/com.tencent.wechatappex.desktop",
+    "Name": "WeChatAppEx",
+    "Exec": "/opt/wechat/RadiumWMPF/runtime/WeChatAppEx",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/compton.desktop",
+    "Name": "compton",
+    "Exec": "compton",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Utility;"
+  },
+  {
+    "file": "/usr/share/applications/engrampa.desktop",
+    "Name": "Engrampa Archive Manager",
+    "Exec": "engrampa %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Utility;Archiving;Compression;"
+  },
+  {
+    "file": "/usr/share/applications/envy24control.desktop",
+    "Name": "Envy24 Control",
+    "Exec": "envy24control",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/fcitx5-configtool.desktop",
+    "Name": "Fcitx 5 Configuration",
+    "Exec": "/usr/bin/fcitx5-configtool",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;"
+  },
+  {
+    "file": "/usr/share/applications/fcitx5-wayland-launcher.desktop",
+    "Name": "Fcitx 5 Wayland Launcher (Experimental)",
+    "Exec": "/usr/lib/fcitx5-wayland-launcher --reopen",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "System;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/firefox.desktop",
+    "Name": "Firefox",
+    "Exec": "/usr/lib/firefox/firefox %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Network;WebBrowser;"
+  },
+  {
+    "file": "/usr/share/applications/gcr-prompter.desktop",
+    "Name": "Access Prompt",
+    "Exec": "/usr/lib/gcr-prompter",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/gcr-viewer.desktop",
+    "Name": "View file",
+    "Exec": "/usr/bin/gcr-viewer",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/geoclue-demo-agent.desktop",
+    "Name": "Geoclue Demo agent",
+    "Exec": "/usr/lib/geoclue-2.0/demos/agent",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/geoclue-where-am-i.desktop",
+    "Name": "Where am I?",
+    "Exec": "/usr/lib/geoclue-2.0/demos/where-am-i",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/google-maps-geo-handler.desktop",
+    "Name": "Google Maps",
+    "Exec": "kde-geo-uri-handler --coordinate-template \"https://www.google.com/maps/@<LAT>,<LON>,<Z>z\" --query-template \"https://www.google.com/maps/search/<Q>\" --fallback \"https://www.google.com/maps/\" %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/gparted.desktop",
+    "Name": "GParted",
+    "Exec": "/usr/bin/gparted %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;System;Filesystem;"
+  },
+  {
+    "file": "/usr/share/applications/gufw.desktop",
+    "Name": "Firewall Configuration",
+    "Exec": "gufw",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Settings;Security;X-GNOME-Settings-Panel;X-GNOME-SystemSettings;X-Unity-Settings-Panel;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/hdajackretask.desktop",
+    "Name": "HDAJackRetask",
+    "Exec": "hdajackretask",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/hdspconf.desktop",
+    "Name": "HDSPConf",
+    "Exec": "hdspconf",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/hdspmixer.desktop",
+    "Name": "HDSPMixer",
+    "Exec": "hdspmixer",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/htop.desktop",
+    "Name": "Htop",
+    "Exec": "htop",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "System;Monitor;ConsoleOnly;"
+  },
+  {
+    "file": "/usr/share/applications/hwmixvolume.desktop",
+    "Name": "Hwmixvolume",
+    "Exec": "hwmixvolume",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/io.elementary.granite-7.demo.desktop",
+    "Name": "Granite 7 Demo",
+    "Exec": "granite-7-demo",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/io.github.cboxdoerfer.FSearch.desktop",
+    "Name": "FSearch",
+    "Exec": "fsearch",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/ipython.desktop",
+    "Name": "ipython",
+    "Exec": "ipython",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Development;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/jupyterlab.desktop",
+    "Name": "JupyterLab",
+    "Exec": "jupyter-lab %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Development;Education;"
+  },
+  {
+    "file": "/usr/share/applications/kbd-layout-viewer5.desktop",
+    "Name": "Keyboard layout viewer",
+    "Exec": "kbd-layout-viewer5",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Qt;KDE;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/kcm_fcitx5.desktop",
+    "Name": "Input Method",
+    "Exec": "systemsettings kcm_fcitx5",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/kcm_sddm.desktop",
+    "Name": "Login Screen (SDDM)",
+    "Exec": "systemsettings kcm_sddm",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/kitty-open.desktop",
+    "Name": "kitty URL Launcher",
+    "Exec": "kitty +open %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "System;TerminalEmulator;"
+  },
+  {
+    "file": "/usr/share/applications/kitty.desktop",
+    "Name": "kitty",
+    "Exec": "kitty",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "System;TerminalEmulator;"
+  },
+  {
+    "file": "/usr/share/applications/ktelnetservice6.desktop",
+    "Name": "KTelnetService",
+    "Exec": "ktelnetservice6 %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/kvantummanager.desktop",
+    "Name": "Kvantum Manager",
+    "Exec": "kvantummanager",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Qt;Utility;Settings;DesktopSettings;LXQt;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;X-GNOME-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/lightdm-gtk-greeter-settings.desktop",
+    "Name": "LightDM GTK Greeter settings",
+    "Exec": "lightdm-gtk-greeter-settings-pkexec",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Settings;System;Utility;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/lsp-plugins.desktop",
+    "Name": "LSP Plugins",
+    "Exec": "lsp-plugins",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;Audio;AudioVideoEditing;"
+  },
+  {
+    "file": "/usr/share/applications/lstopo.desktop",
+    "Name": "Hardware Locality lstopo",
+    "Exec": "lstopo",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "System;Monitor;"
+  },
+  {
+    "file": "/usr/share/applications/manjaro-hello.desktop",
+    "Name": "Manjaro Hello",
+    "Exec": "/usr/bin/manjaro-hello",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;System;"
+  },
+  {
+    "file": "/usr/share/applications/manjaro-settings-manager.desktop",
+    "Name": "Manjaro Settings Manager",
+    "Exec": "manjaro-settings-manager",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;DesktopSettings;X-LXDE-Settings;X-KDE-Settings;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/menulibre.desktop",
+    "Name": "Menu Editor",
+    "Exec": "/usr/bin/menulibre",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Settings;DesktopSettings;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/micro.desktop",
+    "Name": "Micro",
+    "Exec": "micro %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;TextEditor;Development;"
+  },
+  {
+    "file": "/usr/share/applications/msm_notifier_settings.desktop",
+    "Name": "Manjaro Notifier Settings",
+    "Exec": "msm_notifier --settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;DesktopSettings;X-LXDE-Settings;X-XFCE-SettingsDialog;X-KDE-Settings;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/nl.hjdskes.gcolor3.desktop",
+    "Name": "Color Picker",
+    "Exec": "gcolor3",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Graphics;"
+  },
+  {
+    "file": "/usr/share/applications/nm-applet.desktop",
+    "Name": "NetworkManager Applet",
+    "Exec": "nm-applet",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/nm-connection-editor.desktop",
+    "Name": "Advanced Network Configuration",
+    "Exec": "nm-connection-editor",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Settings;X-GNOME-NetworkSettings;X-GNOME-Utilities;"
+  },
+  {
+    "file": "/usr/share/applications/nvidia-settings.desktop",
+    "Name": "NVIDIA X Server Settings",
+    "Exec": "nvidia-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/nvim.desktop",
+    "Name": "Neovim",
+    "Exec": "nvim %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;TextEditor;Development;"
+  },
+  {
+    "file": "/usr/share/applications/openstreetmap-geo-handler.desktop",
+    "Name": "OpenStreetMap",
+    "Exec": "kde-geo-uri-handler --coordinate-template \"https://www.openstreetmap.org/#map=<Z>/<LAT>/<LON>\" --query-template \"https://www.openstreetmap.org/search?query=<Q>\" --fallback \"https://www.openstreetmap.org\" %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/org.bluesabre.Mugshot.desktop",
+    "Name": "About Me",
+    "Exec": "/usr/bin/mugshot",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Settings;X-GNOME-Settings-Panel;X-GNOME-PersonalSettings;DesktopSettings;X-XFCE;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/org.fcitx.Fcitx5.desktop",
+    "Name": "Fcitx 5",
+    "Exec": "/usr/bin/fcitx5",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "System;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/org.fcitx.fcitx5-config-qt.desktop",
+    "Name": "Fcitx 5 Configuration",
+    "Exec": "fcitx5-config-qt",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Settings;"
+  },
+  {
+    "file": "/usr/share/applications/org.fcitx.fcitx5-migrator.desktop",
+    "Name": "Fcitx 5 Migration Wizard",
+    "Exec": "fcitx5-migrator",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;"
+  },
+  {
+    "file": "/usr/share/applications/org.fcitx.fcitx5-qt5-gui-wrapper.desktop",
+    "Name": "Fcitx 5 Qt5 Gui Wrapper",
+    "Exec": "/usr/lib/fcitx5-qt5-gui-wrapper",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Settings;"
+  },
+  {
+    "file": "/usr/share/applications/org.fcitx.fcitx5-qt6-gui-wrapper.desktop",
+    "Name": "Fcitx 5 Qt6 Gui Wrapper",
+    "Exec": "/usr/lib/fcitx5-qt6-gui-wrapper",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Settings;"
+  },
+  {
+    "file": "/usr/share/applications/org.flameshot.Flameshot.desktop",
+    "Name": "Flameshot",
+    "Exec": "/usr/bin/flameshot",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Graphics;"
+  },
+  {
+    "file": "/usr/share/applications/org.freedesktop.Xwayland.desktop",
+    "Name": "Xwayland",
+    "Exec": "/usr/bin/Xwayland -decorate -displayfd 1",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "System;"
+  },
+  {
+    "file": "/usr/share/applications/org.gnome.Evince-previewer.desktop",
+    "Name": "Print Preview",
+    "Exec": "evince-previewer %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics;"
+  },
+  {
+    "file": "/usr/share/applications/org.gnome.Evince.desktop",
+    "Name": "Document Viewer",
+    "Exec": "evince %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Office;Viewer;Graphics;2DGraphics;VectorGraphics;"
+  },
+  {
+    "file": "/usr/share/applications/org.gnome.clocks.desktop",
+    "Name": "Clocks",
+    "Exec": "gnome-clocks",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Utility;Clock;"
+  },
+  {
+    "file": "/usr/share/applications/org.gnome.seahorse.Application.desktop",
+    "Name": "Passwords and Keys",
+    "Exec": "seahorse %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;Security;Utility;DesktopSettings;X-XFCE-SettingsDialog;"
+  },
+  {
+    "file": "/usr/share/applications/org.gnupg.pinentry-qt.desktop",
+    "Name": "Pinentry",
+    "Exec": "/usr/bin/pinentry-qt",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Qt;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/org.kde.kiod6.desktop",
+    "Name": "KIO",
+    "Exec": "kiod6",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/org.kde.knewstuff-dialog6.desktop",
+    "Name": "KNewStuff Dialog",
+    "Exec": "knewstuff-dialog6",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Qt;KDE;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/org.kde.ksecretd.desktop",
+    "Name": "KDE Wallet Service",
+    "Exec": "ksecretd",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/org.kde.kwalletd.desktop",
+    "Name": "KDE Wallet Service",
+    "Exec": "kwalletd6",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/org.kde.polkit-kde-authentication-agent-1.desktop",
+    "Name": "PolicyKit Authentication Agent",
+    "Exec": "/usr/lib/polkit-kde-authentication-agent-1",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/org.manjaro.pamac.manager.desktop",
+    "Name": "Add/Remove Software",
+    "Exec": "pamac-manager %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GNOME;GTK;System;PackageManager;Settings;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/org.pulseaudio.pavucontrol.desktop",
+    "Name": "Volume Control",
+    "Exec": "pavucontrol",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;Audio;Mixer;GTK;Settings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/org.pwmt.zathura-pdf-mupdf.desktop",
+    "Name": "Zathura",
+    "Exec": "zathura %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Office;Viewer;"
+  },
+  {
+    "file": "/usr/share/applications/org.pwmt.zathura.desktop",
+    "Name": "Zathura",
+    "Exec": "zathura %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Office;Viewer;"
+  },
+  {
+    "file": "/usr/share/applications/org.rncbc.qtractor.desktop",
+    "Name": "Qtractor",
+    "Exec": "qtractor -platform xcb %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Audio;AudioVideo;Midi;Sequencer;X-Multitrack;X-Alsa;X-Jack;Qt;"
+  },
+  {
+    "file": "/usr/share/applications/org.xfce.Parole.desktop",
+    "Name": "Parole Media Player",
+    "Exec": "parole %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;AudioVideo;Player;Video;"
+  },
+  {
+    "file": "/usr/share/applications/org.xfce.mousepad-settings.desktop",
+    "Name": "Text Editor Settings",
+    "Exec": "mousepad --preferences",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/org.xfce.mousepad.desktop",
+    "Name": "Mousepad",
+    "Exec": "mousepad %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;TextEditor;GTK;"
+  },
+  {
+    "file": "/usr/share/applications/org.xfce.ristretto.desktop",
+    "Name": "Ristretto Image Viewer",
+    "Exec": "ristretto %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Graphics;Viewer;"
+  },
+  {
+    "file": "/usr/share/applications/pamac-installer.desktop",
+    "Name": "Software Installer",
+    "Exec": "pamac-installer %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "System;"
+  },
+  {
+    "file": "/usr/share/applications/panel-desktop-handler.desktop",
+    "Name": "Create Launcher on the panel",
+    "Exec": "xfce4-panel --add=launcher %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/panel-preferences.desktop",
+    "Name": "Panel",
+    "Exec": "xfce4-panel --preferences",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/picom.desktop",
+    "Name": "Picom",
+    "Exec": "picom",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Utility;"
+  },
+  {
+    "file": "/usr/share/applications/polkit-gnome-authentication-agent-1.desktop",
+    "Name": "PolicyKit Authentication Agent",
+    "Exec": "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/qt5ct.desktop",
+    "Name": "Qt5 Settings",
+    "Exec": "qt5ct",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;DesktopSettings;Qt;"
+  },
+  {
+    "file": "/usr/share/applications/qt6ct.desktop",
+    "Name": "Qt6 Settings",
+    "Exec": "qt6ct",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Settings;DesktopSettings;Qt;"
+  },
+  {
+    "file": "/usr/share/applications/qv4l2.desktop",
+    "Name": "Qt V4L2 test Utility",
+    "Exec": "qv4l2",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/qvidcap.desktop",
+    "Name": "Qt V4L2 video capture utility",
+    "Exec": "qvidcap",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;"
+  },
+  {
+    "file": "/usr/share/applications/r.desktop",
+    "Name": "R",
+    "Exec": "R",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Math;Science;Education"
+  },
+  {
+    "file": "/usr/share/applications/rofi-theme-selector.desktop",
+    "Name": "Rofi Theme Selector",
+    "Exec": "rofi-theme-selector",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/rofi.desktop",
+    "Name": "Rofi",
+    "Exec": "rofi -show",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/stoken-gui-small.desktop",
+    "Name": "Software Token (small)",
+    "Exec": "stoken-gui --small",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Security;GTK;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/stoken-gui.desktop",
+    "Name": "Software Token",
+    "Exec": "stoken-gui",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Security;GTK;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/swappy.desktop",
+    "Name": "Swappy",
+    "Exec": "swappy -f %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "Utility;Graphics;"
+  },
+  {
+    "file": "/usr/share/applications/thunar-bulk-rename.desktop",
+    "Name": "Bulk Rename",
+    "Exec": "thunar --bulk-rename %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;Core;GTK;Filesystem;"
+  },
+  {
+    "file": "/usr/share/applications/thunar-settings.desktop",
+    "Name": "Thunar Preferences",
+    "Exec": "thunar-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/thunar-volman-settings.desktop",
+    "Name": "Removable Drives and Media",
+    "Exec": "thunar-volman-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/thunar.desktop",
+    "Name": "Thunar File Manager",
+    "Exec": "thunar %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "System;Core;GTK;FileTools;FileManager;"
+  },
+  {
+    "file": "/usr/share/applications/vim.desktop",
+    "Name": "Vim",
+    "Exec": "vim %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;TextEditor;"
+  },
+  {
+    "file": "/usr/share/applications/vlc-openbd.desktop",
+    "Name": "VLC media player (Blu-ray)",
+    "Exec": "/usr/bin/vlc --started-from-file bluray://%f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/vlc-opencda.desktop",
+    "Name": "VLC media player (Audio CD)",
+    "Exec": "/usr/bin/vlc --started-from-file cdda://%f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/vlc-opendvd.desktop",
+    "Name": "VLC media player (DVD)",
+    "Exec": "/usr/bin/vlc --started-from-file dvd://%f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/vlc-openvcd.desktop",
+    "Name": "VLC media player (VCD)",
+    "Exec": "/usr/bin/vlc --started-from-file vcd://%f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/vlc.desktop",
+    "Name": "VLC media player",
+    "Exec": "/usr/bin/vlc --started-from-file %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "AudioVideo;Player;Recorder;"
+  },
+  {
+    "file": "/usr/share/applications/wechat.desktop",
+    "Name": "wechat",
+    "Exec": "/opt/wechat/wechat %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;"
+  },
+  {
+    "file": "/usr/share/applications/wheelmap-geo-handler.desktop",
+    "Name": "wheelmap.org",
+    "Exec": "kde-geo-uri-handler --coordinate-template \"https://wheelmap.org/?lat=<LAT>&lon=<LON>\" --query-template \"https://wheelmap.org/search?q=<Q>\" --fallback \"https://wheelmap.org\" %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/xdg-desktop-portal-gtk.desktop",
+    "Name": "Portal",
+    "Exec": "/usr/lib/xdg-desktop-portal-gtk",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/usr/share/applications/xdvi.desktop",
+    "Name": "XDvi",
+    "Exec": "xdvi %f",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Graphics;Viewer;"
+  },
+  {
+    "file": "/usr/share/applications/xfburn.desktop",
+    "Name": "Xfburn",
+    "Exec": "xfburn %F",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "X-XFCE;GTK;DiscBurning;Archiving;AudioVideo;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-backdrop-settings.desktop",
+    "Name": "Desktop",
+    "Exec": "xfdesktop-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-display-settings.desktop",
+    "Name": "Display",
+    "Exec": "xfce4-display-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-keyboard-settings.desktop",
+    "Name": "Keyboard",
+    "Exec": "xfce4-keyboard-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-mouse-settings.desktop",
+    "Name": "Mouse and Touchpad",
+    "Exec": "xfce4-mouse-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-session-settings.desktop",
+    "Name": "Session and Startup",
+    "Exec": "xfce4-session-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-settings-manager.desktop",
+    "Name": "Settings Manager",
+    "Exec": "xfce4-settings-manager",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "X-XFCE;Settings;DesktopSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-ui-settings.desktop",
+    "Name": "Appearance",
+    "Exec": "xfce4-appearance-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-wm-settings.desktop",
+    "Name": "Window Manager",
+    "Exec": "xfwm4-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-wmtweaks-settings.desktop",
+    "Name": "Window Manager Tweaks",
+    "Exec": "xfwm4-tweaks-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce-workspaces-settings.desktop",
+    "Name": "Workspaces",
+    "Exec": "xfwm4-workspace-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-about.desktop",
+    "Name": "About Xfce",
+    "Exec": "xfce4-about",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-accessibility-settings.desktop",
+    "Name": "Accessibility",
+    "Exec": "xfce4-accessibility-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-appfinder.desktop",
+    "Name": "Application Finder",
+    "Exec": "xfce4-appfinder",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;X-XFCE;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-clipman-settings.desktop",
+    "Name": "Clipboard Manager Settings",
+    "Exec": "xfce4-clipman-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-clipman.desktop",
+    "Name": "Clipboard Manager",
+    "Exec": "xfce4-clipman",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Utility;TrayIcon;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-color-settings.desktop",
+    "Name": "Color Profiles",
+    "Exec": "xfce4-color-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-dict.desktop",
+    "Name": "Dictionary",
+    "Exec": "xfce4-dict",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Office;TextTools;Dictionary;GTK;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-file-manager.desktop",
+    "Name": "File Manager",
+    "Exec": "exo-open --launch FileManager %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-mail-reader.desktop",
+    "Name": "Mail Reader",
+    "Exec": "exo-open --launch MailReader %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Network;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-mime-settings.desktop",
+    "Name": "Default Applications",
+    "Exec": "xfce4-mime-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-SystemSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-notes.desktop",
+    "Name": "Notes",
+    "Exec": "xfce4-notes",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Utility;TrayIcon;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-notifyd-config.desktop",
+    "Name": "Notifications",
+    "Exec": "xfce4-notifyd-config",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-power-manager-settings.desktop",
+    "Name": "Power Manager",
+    "Exec": "xfce4-power-manager-settings",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-run.desktop",
+    "Name": "Run Program...",
+    "Exec": "xfce4-appfinder --collapsed",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-screensaver-preferences.desktop",
+    "Name": "Xfce Screensaver",
+    "Exec": "xfce4-screensaver-preferences",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Settings;DesktopSettings;X-XFCE-PersonalSettings;X-XFCE-SettingsDialog;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-screenshooter.desktop",
+    "Name": "Screenshot",
+    "Exec": "xfce4-screenshooter",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-sensors.desktop",
+    "Name": "Sensor Viewer",
+    "Exec": "xfce4-sensors",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "X-XFCE;Utility;System;Monitor;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-session-logout.desktop",
+    "Name": "Log Out",
+    "Exec": "xfce4-session-logout",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "System;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-settings-editor.desktop",
+    "Name": "Settings Editor",
+    "Exec": "xfce4-settings-editor",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-taskmanager.desktop",
+    "Name": "Task Manager",
+    "Exec": "xfce4-taskmanager",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "System;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-terminal-emulator.desktop",
+    "Name": "Terminal Emulator",
+    "Exec": "exo-open --launch TerminalEmulator",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Utility;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-terminal-settings.desktop",
+    "Name": "Xfce Terminal Settings",
+    "Exec": "xfce4-terminal --preferences",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "true",
+    "Categories": "XFCE;GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-terminal.desktop",
+    "Name": "Xfce Terminal",
+    "Exec": "xfce4-terminal",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "GTK;System;TerminalEmulator;"
+  },
+  {
+    "file": "/usr/share/applications/xfce4-web-browser.desktop",
+    "Name": "Web Browser",
+    "Exec": "exo-open --launch WebBrowser %u",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Network;X-XFCE;X-Xfce-Toplevel;"
+  },
+  {
+    "file": "/usr/share/applications/xgps.desktop",
+    "Name": "xgps",
+    "Exec": "xgps",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Application;Maps;Utility;"
+  },
+  {
+    "file": "/usr/share/applications/xgpsspeed.desktop",
+    "Name": "xgpsspeed",
+    "Exec": "xgpsspeed",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Application;Maps;Utility;"
+  },
+  {
+    "file": "/home/xxxxxx/.local/share/applications/codex-clean.desktop",
+    "Name": "Codex",
+    "Exec": "/usr/bin/bash /home/xxxxxx/.local/bin/codex-desktop-launch %U",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "false",
+    "Categories": "Development;Utility;"
+  },
+  {
+    "file": "/home/xxxxxx/.local/share/applications/codex-desktop.desktop",
+    "Name": "Hidden codex-desktop.desktop",
+    "Exec": "",
+    "Type": "Application",
+    "Hidden": "true",
+    "NoDisplay": "true",
+    "Categories": ""
+  },
+  {
+    "file": "/home/xxxxxx/.local/share/applications/mihomo.desktop",
+    "Name": "Mihomo Proxy Manager",
+    "Exec": "/home/xxxxxx/.local/bin/mihomo-manager open",
+    "Type": "Application",
+    "Hidden": "",
+    "NoDisplay": "",
+    "Categories": "Network;"
+  }
+]

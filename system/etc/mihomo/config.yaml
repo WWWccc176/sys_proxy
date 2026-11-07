@@ -1,0 +1,264 @@
+mixed-port: 7890
+allow-lan: false
+bind-address: xxxxxx
+mode: rule
+log-level: warning
+ipv6: false
+tcp-concurrent: true
+unified-delay: true
+external-controller: xxxxxx:9090
+secret: xxxxxx
+profile:
+  store-selected: true
+  store-fake-ip: true
+proxy-providers:
+  新订阅:
+    type: http
+    url: xxxxxx
+    path: ./subscription.yaml
+    interval: 21600
+    proxy: DIRECT
+    header:
+      User-Agent:
+      - clash.meta/1.19.33
+    exclude-filter: 剩余|到期|流量|套餐|官网
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 180
+      timeout: 8000
+      lazy: false
+      expected-status: 204
+  旧订阅:
+    type: http
+    url: xxxxxx
+    interval: 86400
+    path: ./legacy.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 180
+      timeout: 8000
+      lazy: false
+      expected-status: 204
+    proxy: DIRECT
+    exclude-filter: 剩余|到期|流量|套餐|官网
+    override:
+      additional-prefix: '旧 | '
+proxy-groups:
+- name: 稳定代理
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  expected-status: 204
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  proxies:
+  - 日本优选
+  - 新加坡优选
+  - 新订阅备用
+  - 旧订阅备用
+- name: AI稳定
+  type: fallback
+  url: https://api.openai.com/v1/models
+  expected-status: 401
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  proxies:
+  - AI优选
+  - AI备用
+  - 旧AI备用
+- name: 日本优选
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  expected-status: 204
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 新订阅
+  filter: AWS日本0[56]
+- name: 新加坡优选
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  expected-status: 204
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 新订阅
+  filter: 新加坡3 \| 高速专线-hy2
+- name: AI备用
+  type: fallback
+  url: https://api.openai.com/v1/models
+  expected-status: 401
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 新订阅
+  filter: ^(?:🇯🇵AWS日本05 \| 电信移动联通推荐|🇸🇬新加坡3 \| 高速专线\-hy2|🇯🇵AWS日本06 \| 电信移动联通推荐|🇯🇵日本东京02\-0\.1倍
+    \| 电信联通推荐|🇸🇬AWS新加坡03 \| 电信移动联通推荐|🇸🇬AWS新加坡05 \| 电信移动联通推荐|🇸🇬AWS新加坡01 \| 电信移动联通推荐|🇸🇬AWS新加坡02
+    \| 电信移动联通推荐)$
+- name: 新订阅备用
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  expected-status: 204
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 新订阅
+- name: 旧订阅备用
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  expected-status: 204
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 旧订阅
+- name: AI优选
+  type: fallback
+  url: https://api.openai.com/v1/models
+  expected-status: 401
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 新订阅
+  filter: AWS日本0[56]
+- name: 旧AI备用
+  type: fallback
+  url: https://api.openai.com/v1/models
+  expected-status: 401
+  interval: 180
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  use:
+  - 旧订阅
+  filter: 日本|新加坡|美国|台湾|韩国|加拿大|英国|法国|德国|澳洲
+  exclude-filter: 5倍|10倍|下载
+rules:
+- DOMAIN,api.github.com,DIRECT
+- RULE-SET,private,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- DOMAIN-SUFFIX,deepseek.com,DIRECT
+- DOMAIN-SUFFIX,deepseek.cn,DIRECT
+- DOMAIN-SUFFIX,tsinghua.edu.cn,DIRECT
+- DOMAIN-SUFFIX,ustc.edu.cn,DIRECT
+- DOMAIN-SUFFIX,sjtu.edu.cn,DIRECT
+- DOMAIN-SUFFIX,aliyun.com,DIRECT
+- DOMAIN-SUFFIX,npmmirror.com,DIRECT
+- DOMAIN-SUFFIX,pypi.tuna.tsinghua.edu.cn,DIRECT
+- DOMAIN-SUFFIX,goproxy.cn,DIRECT
+- DOMAIN-SUFFIX,volces.com,DIRECT
+- DOMAIN-SUFFIX,volcengine.com,DIRECT
+- DOMAIN-SUFFIX,pqjc.site,DIRECT
+- RULE-SET,openai,AI稳定
+- RULE-SET,cn,DIRECT
+- RULE-SET,github,稳定代理
+- RULE-SET,gfw,稳定代理
+- MATCH,DIRECT
+external-ui: ./ui
+external-ui-url: https://codeload.github.com/MetaCubeX/metacubexd/zip/refs/heads/gh-pages
+rule-providers:
+  private:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./private.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs
+    interval: 86400
+    proxy: 稳定代理
+  cn:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./cn.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs
+    interval: 86400
+    proxy: 稳定代理
+  gfw:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./gfw.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs
+    interval: 86400
+    proxy: 稳定代理
+  openai:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./openai.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs
+    interval: 86400
+    proxy: 稳定代理
+  github:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./github.mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs
+    interval: 86400
+    proxy: 稳定代理
+dns:
+  enable: true
+  listen: xxxxxx:1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: xxxxxx/16
+  fake-ip-filter:
+  - +.lan
+  - +.local
+  - +.xjtlu.edu.cn
+  - localhost.ptlogin2.qq.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  proxy-server-nameserver:
+  - https://dns.alidns.com/dns-query
+  direct-nameserver:
+  - system
+  nameserver-policy:
+    +.xjtlu.edu.cn:
+    - system
+    rule-set:private:
+    - system
+    rule-set:cn:
+    - https://dns.alidns.com/dns-query
+    rule-set:gfw:
+    - https://1.1.1.1/dns-query#稳定代理
+    rule-set:openai:
+    - https://1.1.1.1/dns-query#稳定代理
+    rule-set:github:
+    - https://1.1.1.1/dns-query#稳定代理
+    api.github.com:
+    - system
+  respect-rules: true
+tun:
+  enable: true
+  device: mihomo-tun
+  stack: mixed
+  auto-route: true
+  auto-redirect: true
+  auto-detect-interface: true
+  dns-hijack:
+  - any:53
+  - tcp://any:53

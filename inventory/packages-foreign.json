@@ -1,0 +1,9 @@
+{
+  "command": [
+    "pacman",
+    "-Qqm"
+  ],
+  "returncode": 0,
+  "stdout": "catppuccin-cursors-mocha\ncatppuccin-gtk-theme-mocha\ncodex-desktop\nlinux-headers\nwechat-bin\n",
+  "stderr": ""
+}

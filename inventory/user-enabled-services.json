@@ -1,0 +1,13 @@
+{
+  "command": [
+    "systemctl",
+    "--user",
+    "list-unit-files",
+    "--state=enabled",
+    "--no-pager",
+    "--no-legend"
+  ],
+  "returncode": 0,
+  "stdout": "codex-update-manager.service enabled enabled\nwireplumber.service          enabled enabled\nxdg-user-dirs.service        enabled enabled\ngnome-keyring-daemon.socket  enabled enabled\np11-kit-server.socket        enabled enabled\npipewire-pulse.socket        enabled enabled\npipewire.socket              enabled enabled\n",
+  "stderr": ""
+}

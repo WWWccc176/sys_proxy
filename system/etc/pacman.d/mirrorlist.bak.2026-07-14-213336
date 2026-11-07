@@ -1,0 +1,9 @@
+##
+## Manjaro Linux custom mirrorlist
+## Generated on 2026-07-12 19:13
+##
+## Please use 'pacman-mirrors -id' To reset custom mirrorlist
+## Please use 'pacman-mirrors -c all' To reset custom mirrorlist
+## To remove custom config run  'pacman-mirrors -c all'
+##
+

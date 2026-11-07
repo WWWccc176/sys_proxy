@@ -1,0 +1,16 @@
+profile "eDP-only" {
+    output eDP-1 enable
+    output DP-1 disable
+    output DP-3 disable
+}
+
+profile "DP-1" {
+    output eDP-1 disable
+    output DP-1 enable
+}
+
+profile "DP-3" {
+    output eDP-1 disable
+    output DP-1 disable
+    output DP-3 enable
+}

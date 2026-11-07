@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "pip",
+    "list",
+    "--format=freeze"
+  ],
+  "returncode": 1,
+  "stdout": "\n",
+  "stderr": "/usr/bin/python3: No module named pip\n"
+}

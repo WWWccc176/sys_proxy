@@ -1,0 +1,4 @@
+/scripts/__pycache__/
+/scripts/*.pyc
+/.work/
+/.DS_Store

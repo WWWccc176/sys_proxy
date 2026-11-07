@@ -1,0 +1,9 @@
+{
+  "command": [
+    "systemctl",
+    "get-default"
+  ],
+  "returncode": 0,
+  "stdout": "graphical.target\n",
+  "stderr": ""
+}

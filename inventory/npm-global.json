@@ -1,0 +1,14 @@
+[
+  {
+    "name": "@deepseek-ai/dsh",
+    "prefix": "/home/xxxxxx/.npm-global"
+  },
+  {
+    "name": "@openai/codex",
+    "prefix": "/home/xxxxxx/.npm-global"
+  },
+  {
+    "name": "pnpm",
+    "prefix": "/home/xxxxxx/.npm-global"
+  }
+]

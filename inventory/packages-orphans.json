@@ -1,0 +1,9 @@
+{
+  "command": [
+    "pacman",
+    "-Qdtq"
+  ],
+  "returncode": 0,
+  "stdout": "dkms\ngcc15\nhyprwayland-scanner\npython-decorator\nsimde\nuthash\n",
+  "stderr": ""
+}

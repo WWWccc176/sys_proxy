@@ -1,0 +1,158 @@
+Name	Command	Desktop file
+Singular Manual		/usr/share/applications/Singular-manual.desktop
+Singular	Singular	/usr/share/applications/Singular.desktop
+xmaxima	xmaxima	/usr/share/applications/Xmaxima.desktop
+Manjaro Application Utility	/usr/bin/manjaro-application-utility	/usr/share/applications/application-utility.desktop
+Bluetooth Adapters	blueman-adapters	/usr/share/applications/blueman-adapters.desktop
+Bluetooth Manager	blueman-manager	/usr/share/applications/blueman-manager.desktop
+E-book editor	ebook-edit --detach %f	/usr/share/applications/calibre-ebook-edit.desktop
+E-book viewer	ebook-viewer --detach %f	/usr/share/applications/calibre-ebook-viewer.desktop
+Calibre	calibre --detach %U	/usr/share/applications/calibre-gui.desktop
+LRF viewer	lrfviewer %f	/usr/share/applications/calibre-lrfviewer.desktop
+Cartes	kde-geo-uri-handler --coordinate-template "https://cartes.app/?geo=<URI>" --query-template "https://cartes.app/?geo=<URI>" --fallback "https://cartes.app" %u	/usr/share/applications/cartes-geo-handler.desktop
+CMake	cmake-gui %f	/usr/share/applications/cmake-gui.desktop
+Code - OSS - URL Handler	code-oss --open-url %U	/usr/share/applications/code-oss-url-handler.desktop
+Code - OSS	code-oss %F	/usr/share/applications/code-oss.desktop
+Code - OSS - URL Handler	code-oss --open-url %U	/usr/share/applications/code-url-handler.desktop
+ChatGPT Community	env BAMF_DESKTOP_FILE_HINT=/usr/share/applications/codex-desktop.desktop CHROME_DESKTOP=codex-desktop.desktop /usr/bin/codex-desktop %u	/usr/share/applications/codex-desktop.desktop
+OBS Studio	obs	/usr/share/applications/com.obsproject.Studio.desktop
+WeChatAppEx	/opt/wechat/RadiumWMPF/runtime/WeChatAppEx	/usr/share/applications/com.tencent.wechatappex.desktop
+compton	compton	/usr/share/applications/compton.desktop
+Engrampa Archive Manager	engrampa %U	/usr/share/applications/engrampa.desktop
+Envy24 Control	envy24control	/usr/share/applications/envy24control.desktop
+Fcitx 5 Configuration	/usr/bin/fcitx5-configtool	/usr/share/applications/fcitx5-configtool.desktop
+Fcitx 5 Wayland Launcher (Experimental)	/usr/lib/fcitx5-wayland-launcher --reopen	/usr/share/applications/fcitx5-wayland-launcher.desktop
+Firefox	/usr/lib/firefox/firefox %u	/usr/share/applications/firefox.desktop
+Access Prompt	/usr/lib/gcr-prompter	/usr/share/applications/gcr-prompter.desktop
+View file	/usr/bin/gcr-viewer	/usr/share/applications/gcr-viewer.desktop
+Geoclue Demo agent	/usr/lib/geoclue-2.0/demos/agent	/usr/share/applications/geoclue-demo-agent.desktop
+Where am I?	/usr/lib/geoclue-2.0/demos/where-am-i	/usr/share/applications/geoclue-where-am-i.desktop
+Google Maps	kde-geo-uri-handler --coordinate-template "https://www.google.com/maps/@<LAT>,<LON>,<Z>z" --query-template "https://www.google.com/maps/search/<Q>" --fallback "https://www.google.com/maps/" %u	/usr/share/applications/google-maps-geo-handler.desktop
+GParted	/usr/bin/gparted %f	/usr/share/applications/gparted.desktop
+Firewall Configuration	gufw	/usr/share/applications/gufw.desktop
+HDAJackRetask	hdajackretask	/usr/share/applications/hdajackretask.desktop
+HDSPConf	hdspconf	/usr/share/applications/hdspconf.desktop
+HDSPMixer	hdspmixer	/usr/share/applications/hdspmixer.desktop
+Htop	htop	/usr/share/applications/htop.desktop
+Hwmixvolume	hwmixvolume	/usr/share/applications/hwmixvolume.desktop
+Granite 7 Demo	granite-7-demo	/usr/share/applications/io.elementary.granite-7.demo.desktop
+FSearch	fsearch	/usr/share/applications/io.github.cboxdoerfer.FSearch.desktop
+ipython	ipython	/usr/share/applications/ipython.desktop
+JupyterLab	jupyter-lab %f	/usr/share/applications/jupyterlab.desktop
+Keyboard layout viewer	kbd-layout-viewer5	/usr/share/applications/kbd-layout-viewer5.desktop
+Input Method	systemsettings kcm_fcitx5	/usr/share/applications/kcm_fcitx5.desktop
+Login Screen (SDDM)	systemsettings kcm_sddm	/usr/share/applications/kcm_sddm.desktop
+kitty URL Launcher	kitty +open %U	/usr/share/applications/kitty-open.desktop
+kitty	kitty	/usr/share/applications/kitty.desktop
+KTelnetService	ktelnetservice6 %u	/usr/share/applications/ktelnetservice6.desktop
+Kvantum Manager	kvantummanager	/usr/share/applications/kvantummanager.desktop
+LightDM GTK Greeter settings	lightdm-gtk-greeter-settings-pkexec	/usr/share/applications/lightdm-gtk-greeter-settings.desktop
+LSP Plugins	lsp-plugins	/usr/share/applications/lsp-plugins.desktop
+Hardware Locality lstopo	lstopo	/usr/share/applications/lstopo.desktop
+Manjaro Hello	/usr/bin/manjaro-hello	/usr/share/applications/manjaro-hello.desktop
+Manjaro Settings Manager	manjaro-settings-manager	/usr/share/applications/manjaro-settings-manager.desktop
+Menu Editor	/usr/bin/menulibre	/usr/share/applications/menulibre.desktop
+Micro	micro %F	/usr/share/applications/micro.desktop
+Manjaro Notifier Settings	msm_notifier --settings	/usr/share/applications/msm_notifier_settings.desktop
+Color Picker	gcolor3	/usr/share/applications/nl.hjdskes.gcolor3.desktop
+NetworkManager Applet	nm-applet	/usr/share/applications/nm-applet.desktop
+Advanced Network Configuration	nm-connection-editor	/usr/share/applications/nm-connection-editor.desktop
+NVIDIA X Server Settings	nvidia-settings	/usr/share/applications/nvidia-settings.desktop
+Neovim	nvim %F	/usr/share/applications/nvim.desktop
+OpenStreetMap	kde-geo-uri-handler --coordinate-template "https://www.openstreetmap.org/#map=<Z>/<LAT>/<LON>" --query-template "https://www.openstreetmap.org/search?query=<Q>" --fallback "https://www.openstreetmap.org" %u	/usr/share/applications/openstreetmap-geo-handler.desktop
+About Me	/usr/bin/mugshot	/usr/share/applications/org.bluesabre.Mugshot.desktop
+Fcitx 5	/usr/bin/fcitx5	/usr/share/applications/org.fcitx.Fcitx5.desktop
+Fcitx 5 Configuration	fcitx5-config-qt	/usr/share/applications/org.fcitx.fcitx5-config-qt.desktop
+Fcitx 5 Migration Wizard	fcitx5-migrator	/usr/share/applications/org.fcitx.fcitx5-migrator.desktop
+Fcitx 5 Qt5 Gui Wrapper	/usr/lib/fcitx5-qt5-gui-wrapper	/usr/share/applications/org.fcitx.fcitx5-qt5-gui-wrapper.desktop
+Fcitx 5 Qt6 Gui Wrapper	/usr/lib/fcitx5-qt6-gui-wrapper	/usr/share/applications/org.fcitx.fcitx5-qt6-gui-wrapper.desktop
+Flameshot	/usr/bin/flameshot	/usr/share/applications/org.flameshot.Flameshot.desktop
+Xwayland	/usr/bin/Xwayland -decorate -displayfd 1	/usr/share/applications/org.freedesktop.Xwayland.desktop
+Print Preview	evince-previewer %U	/usr/share/applications/org.gnome.Evince-previewer.desktop
+Document Viewer	evince %U	/usr/share/applications/org.gnome.Evince.desktop
+Clocks	gnome-clocks	/usr/share/applications/org.gnome.clocks.desktop
+Passwords and Keys	seahorse %u	/usr/share/applications/org.gnome.seahorse.Application.desktop
+Pinentry	/usr/bin/pinentry-qt	/usr/share/applications/org.gnupg.pinentry-qt.desktop
+KIO	kiod6	/usr/share/applications/org.kde.kiod6.desktop
+KNewStuff Dialog	knewstuff-dialog6	/usr/share/applications/org.kde.knewstuff-dialog6.desktop
+KDE Wallet Service	ksecretd	/usr/share/applications/org.kde.ksecretd.desktop
+KDE Wallet Service	kwalletd6	/usr/share/applications/org.kde.kwalletd.desktop
+PolicyKit Authentication Agent	/usr/lib/polkit-kde-authentication-agent-1	/usr/share/applications/org.kde.polkit-kde-authentication-agent-1.desktop
+Add/Remove Software	pamac-manager %U	/usr/share/applications/org.manjaro.pamac.manager.desktop
+Volume Control	pavucontrol	/usr/share/applications/org.pulseaudio.pavucontrol.desktop
+Zathura	zathura %U	/usr/share/applications/org.pwmt.zathura-pdf-mupdf.desktop
+Zathura	zathura %U	/usr/share/applications/org.pwmt.zathura.desktop
+Qtractor	qtractor -platform xcb %f	/usr/share/applications/org.rncbc.qtractor.desktop
+Parole Media Player	parole %F	/usr/share/applications/org.xfce.Parole.desktop
+Text Editor Settings	mousepad --preferences	/usr/share/applications/org.xfce.mousepad-settings.desktop
+Mousepad	mousepad %U	/usr/share/applications/org.xfce.mousepad.desktop
+Ristretto Image Viewer	ristretto %U	/usr/share/applications/org.xfce.ristretto.desktop
+Software Installer	pamac-installer %F	/usr/share/applications/pamac-installer.desktop
+Create Launcher on the panel	xfce4-panel --add=launcher %u	/usr/share/applications/panel-desktop-handler.desktop
+Panel	xfce4-panel --preferences	/usr/share/applications/panel-preferences.desktop
+Picom	picom	/usr/share/applications/picom.desktop
+PolicyKit Authentication Agent	/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1	/usr/share/applications/polkit-gnome-authentication-agent-1.desktop
+Qt5 Settings	qt5ct	/usr/share/applications/qt5ct.desktop
+Qt6 Settings	qt6ct	/usr/share/applications/qt6ct.desktop
+Qt V4L2 test Utility	qv4l2	/usr/share/applications/qv4l2.desktop
+Qt V4L2 video capture utility	qvidcap	/usr/share/applications/qvidcap.desktop
+R	R	/usr/share/applications/r.desktop
+Rofi Theme Selector	rofi-theme-selector	/usr/share/applications/rofi-theme-selector.desktop
+Rofi	rofi -show	/usr/share/applications/rofi.desktop
+Software Token (small)	stoken-gui --small	/usr/share/applications/stoken-gui-small.desktop
+Software Token	stoken-gui	/usr/share/applications/stoken-gui.desktop
+Swappy	swappy -f %f	/usr/share/applications/swappy.desktop
+Bulk Rename	thunar --bulk-rename %F	/usr/share/applications/thunar-bulk-rename.desktop
+Thunar Preferences	thunar-settings	/usr/share/applications/thunar-settings.desktop
+Removable Drives and Media	thunar-volman-settings	/usr/share/applications/thunar-volman-settings.desktop
+Thunar File Manager	thunar %U	/usr/share/applications/thunar.desktop
+Vim	vim %F	/usr/share/applications/vim.desktop
+VLC media player (Blu-ray)	/usr/bin/vlc --started-from-file bluray://%f	/usr/share/applications/vlc-openbd.desktop
+VLC media player (Audio CD)	/usr/bin/vlc --started-from-file cdda://%f	/usr/share/applications/vlc-opencda.desktop
+VLC media player (DVD)	/usr/bin/vlc --started-from-file dvd://%f	/usr/share/applications/vlc-opendvd.desktop
+VLC media player (VCD)	/usr/bin/vlc --started-from-file vcd://%f	/usr/share/applications/vlc-openvcd.desktop
+VLC media player	/usr/bin/vlc --started-from-file %U	/usr/share/applications/vlc.desktop
+wechat	/opt/wechat/wechat %U	/usr/share/applications/wechat.desktop
+wheelmap.org	kde-geo-uri-handler --coordinate-template "https://wheelmap.org/?lat=<LAT>&lon=<LON>" --query-template "https://wheelmap.org/search?q=<Q>" --fallback "https://wheelmap.org" %u	/usr/share/applications/wheelmap-geo-handler.desktop
+Portal	/usr/lib/xdg-desktop-portal-gtk	/usr/share/applications/xdg-desktop-portal-gtk.desktop
+XDvi	xdvi %f	/usr/share/applications/xdvi.desktop
+Xfburn	xfburn %F	/usr/share/applications/xfburn.desktop
+Desktop	xfdesktop-settings	/usr/share/applications/xfce-backdrop-settings.desktop
+Display	xfce4-display-settings	/usr/share/applications/xfce-display-settings.desktop
+Keyboard	xfce4-keyboard-settings	/usr/share/applications/xfce-keyboard-settings.desktop
+Mouse and Touchpad	xfce4-mouse-settings	/usr/share/applications/xfce-mouse-settings.desktop
+Session and Startup	xfce4-session-settings	/usr/share/applications/xfce-session-settings.desktop
+Settings Manager	xfce4-settings-manager	/usr/share/applications/xfce-settings-manager.desktop
+Appearance	xfce4-appearance-settings	/usr/share/applications/xfce-ui-settings.desktop
+Window Manager	xfwm4-settings	/usr/share/applications/xfce-wm-settings.desktop
+Window Manager Tweaks	xfwm4-tweaks-settings	/usr/share/applications/xfce-wmtweaks-settings.desktop
+Workspaces	xfwm4-workspace-settings	/usr/share/applications/xfce-workspaces-settings.desktop
+About Xfce	xfce4-about	/usr/share/applications/xfce4-about.desktop
+Accessibility	xfce4-accessibility-settings	/usr/share/applications/xfce4-accessibility-settings.desktop
+Application Finder	xfce4-appfinder	/usr/share/applications/xfce4-appfinder.desktop
+Clipboard Manager Settings	xfce4-clipman-settings	/usr/share/applications/xfce4-clipman-settings.desktop
+Clipboard Manager	xfce4-clipman	/usr/share/applications/xfce4-clipman.desktop
+Color Profiles	xfce4-color-settings	/usr/share/applications/xfce4-color-settings.desktop
+Dictionary	xfce4-dict	/usr/share/applications/xfce4-dict.desktop
+File Manager	exo-open --launch FileManager %u	/usr/share/applications/xfce4-file-manager.desktop
+Mail Reader	exo-open --launch MailReader %u	/usr/share/applications/xfce4-mail-reader.desktop
+Default Applications	xfce4-mime-settings	/usr/share/applications/xfce4-mime-settings.desktop
+Notes	xfce4-notes	/usr/share/applications/xfce4-notes.desktop
+Notifications	xfce4-notifyd-config	/usr/share/applications/xfce4-notifyd-config.desktop
+Power Manager	xfce4-power-manager-settings	/usr/share/applications/xfce4-power-manager-settings.desktop
+Run Program...	xfce4-appfinder --collapsed	/usr/share/applications/xfce4-run.desktop
+Xfce Screensaver	xfce4-screensaver-preferences	/usr/share/applications/xfce4-screensaver-preferences.desktop
+Screenshot	xfce4-screenshooter	/usr/share/applications/xfce4-screenshooter.desktop
+Sensor Viewer	xfce4-sensors	/usr/share/applications/xfce4-sensors.desktop
+Log Out	xfce4-session-logout	/usr/share/applications/xfce4-session-logout.desktop
+Settings Editor	xfce4-settings-editor	/usr/share/applications/xfce4-settings-editor.desktop
+Task Manager	xfce4-taskmanager	/usr/share/applications/xfce4-taskmanager.desktop
+Terminal Emulator	exo-open --launch TerminalEmulator	/usr/share/applications/xfce4-terminal-emulator.desktop
+Xfce Terminal Settings	xfce4-terminal --preferences	/usr/share/applications/xfce4-terminal-settings.desktop
+Xfce Terminal	xfce4-terminal	/usr/share/applications/xfce4-terminal.desktop
+Web Browser	exo-open --launch WebBrowser %u	/usr/share/applications/xfce4-web-browser.desktop
+xgps	xgps	/usr/share/applications/xgps.desktop
+xgpsspeed	xgpsspeed	/usr/share/applications/xgpsspeed.desktop
+Codex	/usr/bin/bash /home/xxxxxx/.local/bin/codex-desktop-launch %U	/home/xxxxxx/.local/share/applications/codex-clean.desktop
+Hidden codex-desktop.desktop		/home/xxxxxx/.local/share/applications/codex-desktop.desktop
+Mihomo Proxy Manager	/home/xxxxxx/.local/bin/mihomo-manager open	/home/xxxxxx/.local/share/applications/mihomo.desktop

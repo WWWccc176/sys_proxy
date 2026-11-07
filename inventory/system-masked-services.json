@@ -1,0 +1,12 @@
+{
+  "command": [
+    "systemctl",
+    "list-unit-files",
+    "--state=masked",
+    "--no-pager",
+    "--no-legend"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": ""
+}

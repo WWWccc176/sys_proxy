@@ -1,0 +1,114 @@
+[
+  {
+    "path": "/etc/credstore",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/credstore.encrypted",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/.pwd.lock",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/adjtime",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/group",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/group-",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/gshadow",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/gshadow-",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/ld.so.cache",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/locale.gen.pacnew",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/machine-id",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/mtab",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/passwd",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/passwd-",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/shadow",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/shadow-",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/ca-certificates/extracted",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/default/grub.bak",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/default/grub.pacnew",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/lightdm/lightdm.conf.pacnew",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/mihomo/ui",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/mihomo/cache.db",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/pacman.d/gnupg",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/plymouth/plymouthd.conf.pacnew",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/ssl/certs",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/ssl/private",
+    "reason": "identity store or regenerated data"
+  },
+  {
+    "path": "/etc/tpm2-tss/fapi-profiles/P_ECCP384SHA384.json.pacnew",
+    "reason": "identity/runtime/backup file"
+  },
+  {
+    "path": "/etc/tpm2-tss/fapi-profiles/P_RSA3072SHA384.json.pacnew",
+    "reason": "identity/runtime/backup file"
+  }
+]

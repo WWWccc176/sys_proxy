@@ -1,0 +1,31 @@
+set -euo pipefail
+
+export HOME="/home/xxxxxx"
+export CODEX_HOME="/home/xxxxxx/.codex"
+export CODEX_CLI_PATH="/home/xxxxxx/.npm-global/bin/codex"
+export PATH="/home/xxxxxx/.npm-global/bin:/usr/bin:/home/xxxxxx/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/bin"
+
+RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+
+if ! pgrep -f '/opt/codex-desktop/ChatGPT' >/dev/null 2>&1; then
+    pkill -TERM -x ChatGPT 2>/dev/null || true
+    pkill -TERM -f 'codex.*app-server' 2>/dev/null || true
+    sleep 1
+    rm -f "$HOME/.local/state/codex-desktop/app.pid"
+    rm -f "$HOME/.local/state/codex-desktop/webview.pid"
+    rm -f "$RUNTIME_DIR/codex-desktop/launch-action.sock"
+    rm -f "$HOME/.config/Codex/SingletonLock"
+    rm -f "$HOME/.config/Codex/SingletonSocket"
+    rm -f "$HOME/.config/Codex/SingletonCookie"
+fi
+
+(
+    sleep 6
+    xdg-settings set default-web-browser "firefox.desktop" >/dev/null 2>&1 || true
+    xdg-mime default "firefox.desktop" x-scheme-handler/http >/dev/null 2>&1 || true
+    xdg-mime default "firefox.desktop" x-scheme-handler/https >/dev/null 2>&1 || true
+    xdg-mime default "firefox.desktop" text/html >/dev/null 2>&1 || true
+    xdg-mime default "firefox.desktop" application/xhtml+xml >/dev/null 2>&1 || true
+) &
+
+exec "/opt/codex-desktop/start.sh" "$@"

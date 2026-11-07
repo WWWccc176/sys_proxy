@@ -1,0 +1,101 @@
+#!/usr/bin/python3
+"""Open and update the local, pacman-managed Mihomo installation."""
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+CONTROL = pathlib.Path.home() / ".config/mihomo/control.json"
+control = json.loads(CONTROL.read_text())
+opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+
+def api(route, method="GET", timeout=20):
+    request = urllib.request.Request(
+        control["url"] + route,
+        headers={"Authorization": "Bearer " + control["secret"]},
+        method=method,
+    )
+    with opener.open(request, timeout=timeout) as response:
+        body = response.read()
+        return json.loads(body) if body else {}
+
+
+def update():
+    installed = subprocess.check_output(["/usr/bin/mihomo", "-v"], text=True)
+    version = re.search(r"Mihomo Meta (\S+)", installed).group(1)
+    if api("/version")["version"] != version:
+        subprocess.run(["sudo", "/usr/bin/mihomo", "-t", "-d", "/etc/mihomo",
+                        "-f", "/etc/mihomo/config.yaml"], check=True)
+        subprocess.run(["sudo", "/usr/bin/systemctl", "restart", "mihomo"], check=True)
+        for attempt in range(20):
+            try:
+                if api("/version")["version"] == version:
+                    break
+            except (OSError, urllib.error.URLError):
+                pass
+            time.sleep(0.5)
+        else:
+            raise RuntimeError("updated core did not become ready")
+        print(":: Mihomo core restarted after package update.")
+    failed = False
+    for kind in ("proxies", "rules"):
+        providers = api("/providers/" + kind).get("providers", {})
+        for name, provider in providers.items():
+            if provider.get("vehicleType") != "HTTP":
+                continue
+            try:
+                api("/providers/" + kind + "/" + urllib.parse.quote(name, safe=""),
+                    "PUT", timeout=90)
+                print(":: Updated " + kind + ": " + name)
+            except (OSError, urllib.error.URLError, ValueError):
+                print(":: Update failed; existing cache retained: " + name, file=sys.stderr)
+                failed = True
+    try:
+        api("/upgrade/ui", "POST", timeout=90)
+        print(":: Updated local MetaCubeXD dashboard.")
+    except (OSError, urllib.error.URLError, ValueError):
+        print(":: Dashboard update failed.", file=sys.stderr)
+        failed = True
+    return int(failed)
+
+
+def main():
+    action = sys.argv[1] if len(sys.argv) > 1 else "open"
+    if action == "open":
+        api("/version")
+        address = urllib.parse.urlsplit(control["url"])
+        query = urllib.parse.urlencode({"hostname": address.hostname,
+                                      "port": address.port, "http": "true",
+                                      "secret": control["secret"]})
+        subprocess.run(["xdg-open", control["url"] + "/ui/#/setup?" + query],
+                       check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    elif action == "update":
+        return update()
+    elif action == "status":
+        print("Mihomo " + api("/version")["version"])
+        config = api("/configs")
+        print("Mode: " + config["mode"] + "; TUN: " +
+              ("enabled" if config.get("tun", {}).get("enable") else "disabled"))
+        for name, group in api("/proxies").get("proxies", {}).items():
+            if name != "GLOBAL" and "now" in group:
+                print(name + ": " + group["now"])
+    else:
+        print("Usage: mihomo-manager [open|status|update]", file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (OSError, ValueError, RuntimeError, urllib.error.URLError,
+            subprocess.SubprocessError) as error:
+        print("Mihomo operation failed (" + type(error).__name__ +
+              "). Check systemctl status mihomo.", file=sys.stderr)
+        sys.exit(1)

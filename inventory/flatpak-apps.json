@@ -1,0 +1,9 @@
+{
+  "command": [
+    "flatpak",
+    "list",
+    "--app",
+    "--columns=application,branch,arch,origin,installation"
+  ],
+  "unavailable": "FileNotFoundError"
+}

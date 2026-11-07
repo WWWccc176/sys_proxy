@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Codex
+Comment=ChatGPT Community Codex
+Exec=/usr/bin/bash /home/xxxxxx/.local/bin/codex-desktop-launch %U
+Icon=codex-desktop
+Terminal=false
+Categories=Development;Utility;
+StartupNotify=true
+StartupWMClass=ChatGPT
+MimeType=x-scheme-handler/codex;
+NoDisplay=false
+DBusActivatable=false

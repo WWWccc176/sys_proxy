@@ -1,0 +1,12 @@
+[
+  {
+    "name": "web",
+    "packages": []
+  },
+  {
+    "name": "dsh-tui",
+    "packages": [
+      "@deepseek-harness-tui/dsh-tui"
+    ]
+  }
+]

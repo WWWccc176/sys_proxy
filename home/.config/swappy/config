@@ -1,0 +1,14 @@
+[Default]
+# 设置默认保存路径为你刚才建的文件夹
+save_dir=$HOME/Pictures/Screenshots
+
+# 魔法1：让每次截图的名字都加上精确到秒的时间戳，绝对不再重名！
+save_filename_format=Screenshot-%Y%m%d-%H%M%S.png
+
+# 魔法2：阅后即焚！点击“复制”或“保存”后，画板瞬间自动消失！
+early_exit=true
+
+# 下面是一些美化选项（线条更粗，字体更大，看着更舒服）
+line_size=5
+text_size=20
+text_font=JetBrainsMono Nerd Font

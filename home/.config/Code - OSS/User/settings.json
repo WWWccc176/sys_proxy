@@ -1,0 +1,10 @@
+{
+    "http.noProxy": [
+        "http://xxxxxx:7890"
+    ],
+    "http.proxyStrictSSL": false,
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "notebook.output.textLineLimit": 500,
+    "notebook.output.scrolling": true,
+    "chat.agent.sandbox.enabled": "on"
+}

@@ -1,0 +1,14 @@
+#%PAM-1.0
+# Preserve the existing login auth stack; shorten failure delay for hyprlock only.
+# Keep in sync with pambase when the shared authentication policy changes.
+auth optional pam_faildelay.so delay=300000
+auth requisite pam_nologin.so
+auth required pam_shells.so
+auth requisite pam_nologin.so
+auth required pam_faillock.so preauth nodelay
+-auth [success=2 default=ignore] pam_systemd_home.so
+auth [success=1 default=bad] pam_unix.so try_first_pass nullok nodelay
+auth [default=die] pam_faillock.so authfail nodelay
+auth optional pam_permit.so
+auth required pam_env.so
+auth required pam_faillock.so authsucc nodelay

@@ -1,0 +1,8 @@
+{
+  "command": [
+    "flatpak",
+    "remotes",
+    "--columns=name,url,options"
+  ],
+  "unavailable": "FileNotFoundError"
+}

@@ -1,0 +1,23 @@
+{
+  "package_policy": "names and sources only; install latest available",
+  "official_languages": [
+    "koka",
+    "zig"
+  ],
+  "codex_desktop_source": "https://github.com/ilysenko/codex-desktop-linux",
+  "foreign_not_in_aur": [
+    "codex-desktop",
+    "linux-headers"
+  ],
+  "driver_profiles": [
+    "video-linux",
+    "video-modesetting",
+    "video-hybrid-intel-nvidia-prime"
+  ],
+  "cargo_packages": [
+    "rustlings"
+  ],
+  "managed_python_aliases": [
+    "3.13"
+  ]
+}

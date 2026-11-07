@@ -1,0 +1,106 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-weight: bold;
+}
+
+.blank-window { background: transparent; }
+
+/* 整个控制中心的背景 */
+.control-center {
+    background-color: rgba(30, 30, 46, 0.85); /* 深黑磨砂底色 */
+    border-radius: 20px;
+    border: 2px solid #cba6f7; /* 紫色发光边框 */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+/* 顶部标题栏 */
+.widget-title {
+    color: #cdd6f4;
+    font-size: 1.2rem;
+    margin: 15px;
+}
+.widget-title>button {
+    color: #1e1e2e;
+    background: #cba6f7;
+    border-radius: 10px;
+    padding: 5px 15px;
+    border: none;
+}
+
+/* 勿扰模式按钮 */
+.widget-dnd {
+    margin: 5px 15px;
+    background: #181825;
+    border-radius: 15px;
+    color: #f38ba8;
+}
+
+/* 音量滑块区域 */
+.widget-volume {
+    background: #181825;
+    padding: 10px 15px;
+    margin: 10px 15px;
+    border-radius: 15px;
+    color: #89b4fa;
+}
+
+/* 媒体播放器 (打开网易云或Spotify时显示) */
+.widget-mpris {
+    background: #181825;
+    margin: 10px 15px;
+    border-radius: 15px;
+    color: #a6e3a1;
+}
+
+/* 单条通知的卡片样式 */
+.notification-row .notification-background {
+    background: #181825;
+    border-radius: 15px;
+    margin: 8px 15px;
+}
+.notification-row .notification-background .notification-content .summary {
+    color: #89b4fa;
+    font-size: 1.1rem;
+}
+.notification-row .notification-background .notification-content .body {
+    color: #cdd6f4;
+}
+/* ==================================== */
+/* 快捷按钮矩阵 (iPhone 控制中心风格) */
+/* ==================================== */
+.widget-buttons-grid {
+    background-color: #181825;
+    border-radius: 15px;
+    margin: 10px 15px;
+    padding: 12px;
+}
+
+.widget-buttons-grid>flowbox>flowboxchild>button {
+    background-color: #313244;
+    border-radius: 15px; /* 圆角方块 */
+    min-width: 58px;
+    min-height: 58px;
+    margin: 4px;
+    color: #cdd6f4;
+    font-size: 26px; /* 超大图标 */
+    transition: all 0.2s ease-in-out;
+    border: none;
+}
+
+/* 鼠标悬停时的紫色发光呼吸灯效果 */
+.widget-buttons-grid>flowbox>flowboxchild>button:hover {
+    background-color: #cba6f7;
+    color: #1e1e2e;
+    box-shadow: 0 0 12px rgba(203, 166, 247, 0.6);
+}
+
+/* ==================================== */
+/* 背光亮度滑块 (对应黄色的太阳) */
+/* ==================================== */
+.widget-backlight {
+    background: #181825;
+    padding: 10px 15px;
+    margin: 10px 15px;
+    border-radius: 15px;
+    color: #f9e2af; /* 暖黄色图标 */
+}

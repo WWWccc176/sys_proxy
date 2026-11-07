@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export PATH="$HOME/.npm-global/bin:$PATH"
+export HTTP_PROXY=http://xxxxxx:7890
+export HTTPS_PROXY="$HTTP_PROXY"
+export ALL_PROXY="$HTTP_PROXY"
+export http_proxy="$HTTP_PROXY"
+export https_proxy="$HTTP_PROXY"
+export all_proxy="$HTTP_PROXY"
+export NO_PROXY=localhost,xxxxxx,::1
+export no_proxy="$NO_PROXY"
+
+if [ -x "$HOME/.npm-global/bin/codex" ]; then
+    export CODEX_CLI_PATH="$HOME/.npm-global/bin/codex"
+fi
+
+exec /opt/codex-desktop/start.sh \
+    --proxy-server=http://xxxxxx:7890 \
+    '--proxy-bypass-list=localhost;xxxxxx;[::1]' \
+    "$@"

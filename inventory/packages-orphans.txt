@@ -1,0 +1,6 @@
+dkms
+gcc15
+hyprwayland-scanner
+python-decorator
+simde
+uthash

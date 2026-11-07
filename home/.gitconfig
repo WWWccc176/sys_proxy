@@ -1,0 +1,12 @@
+[user]
+	name = xxxxxx
+	email = xxxxxx
+[http]
+	postBuffer = 524288000
+	lowSpeedLimit = 0
+	lowSpeedTime = 999999
+	proxy = http://xxxxxx:7890
+[core]
+	compression = 0
+[https]
+	proxy = http://xxxxxx:7890

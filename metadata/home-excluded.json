@@ -1,0 +1,70 @@
+[
+  {
+    "path": ".config/fcitx5/conf/cached_layouts",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".config/kitty/kitty.conf.bak",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".config/nvim/lua/config/lazy.lua.bak",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".config/obs-studio/basic/profiles/Untitled/service.json.bak",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".config/obs-studio/basic/profiles/Untitled/streamEncoder.json.bak",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".config/obs-studio/basic/scenes/Untitled.json.bak",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".config/picom/picom.conf.bak",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".local/share/fcitx5/rime/build",
+    "reason": "compiled Rime indexes; regenerated from captured dictionaries and schemas"
+  },
+  {
+    "path": ".local/share/fcitx5/rime/rime_ice.userdb/028068.log",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".local/share/fcitx5/rime/rime_ice.userdb/LOG.old",
+    "reason": "login/history/cache/backup"
+  },
+  {
+    "path": ".ssh/*private-keys*",
+    "reason": "excluded identity/login/user-data store"
+  },
+  {
+    "path": ".gnupg",
+    "reason": "excluded identity/login/user-data store"
+  },
+  {
+    "path": ".codex/auth.json",
+    "reason": "excluded identity/login/user-data store"
+  },
+  {
+    "path": ".local/share/keyrings",
+    "reason": "excluded identity/login/user-data store"
+  },
+  {
+    "path": "browser cookies/passwords/history",
+    "reason": "excluded identity/login/user-data store"
+  },
+  {
+    "path": "project source code and virtual environments",
+    "reason": "excluded identity/login/user-data store"
+  },
+  {
+    "path": "downloads, documents, caches and package binaries",
+    "reason": "excluded identity/login/user-data store"
+  }
+]

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Mihomo Proxy Manager
+GenericName=Proxy Manager
+Comment=Local proxy dashboard, automatic failover and routing status
+Exec=/home/xxxxxx/.local/bin/mihomo-manager open
+Icon=network-vpn
+Terminal=false
+Categories=Network;
+Keywords=mihomo;clash;proxy;vpn;dashboard;
+StartupNotify=false
