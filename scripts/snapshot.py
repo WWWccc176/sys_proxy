@@ -285,7 +285,7 @@ def audit():
 
 def publish(pending):
     require_private(); audit()
-    git("push", "--atomic", "origin", pending['commit']+":refs/heads/main", "refs/tags/" + pending["version"], timeout=180)
+    git("push", "--atomic", "origin", pending['commit']+":refs/heads/main", "refs/tags/" + pending["version"], timeout=POLICY.get('push_timeout_seconds',900))
     json_write(STATE / "state.json", {"month": pending["month"], "version": pending["version"], "commit": pending["commit"], "pushed_at": current_date().isoformat()})
     (STATE / 'pending' / (pending['version']+'.json')).unlink(missing_ok=True)
     (STATE / "pending.json").unlink(missing_ok=True)

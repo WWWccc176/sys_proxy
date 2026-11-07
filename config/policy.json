@@ -3,6 +3,7 @@
   "repository": "xxxxxx/sys_proxy",
   "timezone": "Asia/Shanghai",
   "require_private": true,
+  "push_timeout_seconds": 900,
   "max_file_bytes": 47185920,
   "format": 1,
   "sensitive_configuration": "plaintext-in-private-repository",

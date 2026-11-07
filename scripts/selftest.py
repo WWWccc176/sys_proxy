@@ -49,6 +49,7 @@ class SnapshotChecks(unittest.TestCase):
             with mock.patch.object(snapshot,'STATE',state),mock.patch.object(snapshot,'require_private'),mock.patch.object(snapshot,'audit'),mock.patch.object(snapshot,'git') as git:
                 snapshot.publish(pending)
             self.assertIn('--atomic',git.call_args.args)
+            self.assertEqual(git.call_args.kwargs['timeout'],snapshot.POLICY.get('push_timeout_seconds',900))
             self.assertIn(pending['commit']+':refs/heads/main',git.call_args.args)
             self.assertFalse((state/'pending.json').exists())
             self.assertEqual(json.loads((state/'state.json').read_text())['month'],'2026-11')
