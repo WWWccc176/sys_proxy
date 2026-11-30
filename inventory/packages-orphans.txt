@@ -1,6 +1,10 @@
+chrono-date
 dkms
+fast_float
 gcc15
+granite7
 hyprwayland-scanner
 python-decorator
 simde
+utf8cpp
 uthash

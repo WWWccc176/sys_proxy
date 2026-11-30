@@ -3,8 +3,8 @@
     "path": ".zshrc",
     "type": "file",
     "mode": 420,
-    "bytes": 25838,
-    "sha256": "3656910f17a90c425301030234ba2fa998b2349188bf6fafef0c7652ec357aff"
+    "bytes": 29088,
+    "sha256": "04b4c3d4afa94e96a7ef964f14030e03045ac9d152df018e2a9772864c07160a"
   },
   {
     "path": ".zshenv",
@@ -122,8 +122,8 @@
     "path": ".config/Thunar/accels.scm",
     "type": "file",
     "mode": 420,
-    "bytes": 8698,
-    "sha256": "05ffc84196e089b80d5968c18b242f04093081b73d95b345094a1a9c7b8d4919"
+    "bytes": 8556,
+    "sha256": "ba45f153ee49f53627b88a968df0d059fff2ecde9c3b309123ee5e3a8efd1f84"
   },
   {
     "path": ".config/Thunar/uca.xml",
@@ -367,15 +367,15 @@
     "path": ".config/hypr/hyprlua/autostart.lua",
     "type": "file",
     "mode": 420,
-    "bytes": 1993,
-    "sha256": "195e0ea1a631b2189cb39f80611bef1f30f2ddd200e233d1b9d89569221b08e5"
+    "bytes": 1971,
+    "sha256": "600372321308de13a8eb0b4ba51783aa1e7be6eda1ce9df256d13b995025bee0"
   },
   {
     "path": ".config/hypr/hyprlua/binds.lua",
     "type": "file",
     "mode": 420,
-    "bytes": 3020,
-    "sha256": "b5376667424db5166681e30b862f86291f81b90a533110e00c7c62a6ebf17a0f"
+    "bytes": 6351,
+    "sha256": "6552f0c0891f267040cf78d55a4f34187b402c7582745eaea1cf5cbb379ad261"
   },
   {
     "path": ".config/hypr/hyprlua/environment.lua",
@@ -417,7 +417,7 @@
     "type": "file",
     "mode": 384,
     "bytes": 117,
-    "sha256": "331283252944b8eea28bc2b8d57f63f7011b3cf15286feb2035339c01ceae371"
+    "sha256": "3e400421510f10ee747a21590a59e7e5f0baa91451130611c144e3416a2e1e28"
   },
   {
     "path": ".config/ibus/bus/f5a1b83e76f545da98f96e753cf99696-unix-wayland-0",
@@ -431,7 +431,7 @@
     "type": "file",
     "mode": 384,
     "bytes": 117,
-    "sha256": "331283252944b8eea28bc2b8d57f63f7011b3cf15286feb2035339c01ceae371"
+    "sha256": "3e400421510f10ee747a21590a59e7e5f0baa91451130611c144e3416a2e1e28"
   },
   {
     "path": ".config/kanshi/config",
@@ -3719,8 +3719,8 @@
     "path": ".config/xfce4/xfconf/xfce-perchannel-xml/thunar.xml",
     "type": "file",
     "mode": 420,
-    "bytes": 3018,
-    "sha256": "7fbab841f5fea4dcdfca2f9d354a3f85c20fe9041e60ffd30c59567d7a549e33"
+    "bytes": 3013,
+    "sha256": "b0e0a3762464b9668cc8ffb55dad545cb7ba75b04c4602261f3fa679bb119b0f"
   },
   {
     "path": ".config/xfce4/xfconf/xfce-perchannel-xml/xfce4-appfinder.xml",
@@ -4327,7 +4327,7 @@
     "type": "file",
     "mode": 384,
     "bytes": 120,
-    "sha256": "803688ac83c03ab903d974a656d2eaf1d86c0fff6ef4ae44b6be08e2d8c6eeb8"
+    "sha256": "bc63df8651e2666ec768e3e3991fe7bb2a9945b76822f043bef0fe0c70a660ab"
   },
   {
     "path": ".local/share/fcitx5/rime/weasel.yaml",
@@ -5051,7 +5051,7 @@
     "sha256": "4478ec1bb50849590f6d742b7d9a8cf92b41e051a3baae62854a892b4ef9932c"
   },
   {
-    "path": ".local/share/fcitx5/rime/rime_ice.userdb/028061.ldb",
+    "path": ".local/share/fcitx5/rime/rime_ice.userdb/032687.ldb",
     "type": "file",
     "mode": 384,
     "bytes": 7,
@@ -5059,7 +5059,7 @@
     "redacted": true
   },
   {
-    "path": ".local/share/fcitx5/rime/rime_ice.userdb/028063.ldb",
+    "path": ".local/share/fcitx5/rime/rime_ice.userdb/032691.ldb",
     "type": "file",
     "mode": 384,
     "bytes": 7,
@@ -5091,7 +5091,7 @@
     "redacted": true
   },
   {
-    "path": ".local/share/fcitx5/rime/rime_ice.userdb/MANIFEST-028067",
+    "path": ".local/share/fcitx5/rime/rime_ice.userdb/MANIFEST-032695",
     "type": "file",
     "mode": 384,
     "bytes": 7,
@@ -5265,7 +5265,7 @@
     "type": "file",
     "mode": 384,
     "bytes": 120,
-    "sha256": "3503e7829bb0dae792b1bc8584439324808b48259591b29047d8dc0bc589be07"
+    "sha256": "8c23f3ccdd8149a9cccccd493547d5a5c8d80c37934fc7718c789083b8f388ca"
   },
   {
     "path": ".local/share/fcitx5/rime/sync/xxxxxx/weasel.yaml",
@@ -5314,8 +5314,8 @@
     "path": ".codex/config.toml",
     "type": "file",
     "mode": 384,
-    "bytes": 2602,
-    "sha256": "f74b8ba9adfb03eef15035992bc335aa4b0a7d9bfaa3a54cab52a5bcfa19bca6"
+    "bytes": 2641,
+    "sha256": "802e68d713086144909950819eca29ee93862cdc7b70e13b887b91539aac1671"
   },
   {
     "path": ".codex/AGENTS.md",
@@ -5328,15 +5328,43 @@
     "path": ".codex/rules/default.rules",
     "type": "file",
     "mode": 420,
-    "bytes": 50651,
-    "sha256": "4d802ff1183a243caa33c65c7913e61813b6e97018f323cfaf8d19b15c28627a"
+    "bytes": 52474,
+    "sha256": "3485fe0a0ba425833c9a4a434678ad7a190d993be3bdd26f8b4dddb6e7243f09"
   },
   {
     "path": ".codex/skills/.system/.codex-system-skills.marker",
     "type": "file",
     "mode": 420,
-    "bytes": 17,
-    "sha256": "f7ddaf721fc2fb663b1f7edfcc542a2a0fc473984938f9c9d05813d68eefabd6"
+    "bytes": 16,
+    "sha256": "7af90142d8259ae46a0e293a6baea11de8ca684a0df78bf06328fb0f66a76b48"
+  },
+  {
+    "path": ".codex/skills/.system/create-statusline/SKILL.md",
+    "type": "file",
+    "mode": 420,
+    "bytes": 2781,
+    "sha256": "9c7325cd6cae5cfdee1496388344655bb29d68f955f7054c2321997a92c527f9"
+  },
+  {
+    "path": ".codex/skills/.system/create-statusline/agents/openai.yaml",
+    "type": "file",
+    "mode": 420,
+    "bytes": 43,
+    "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+  },
+  {
+    "path": ".codex/skills/.system/create-statusline/assets/statusline.py",
+    "type": "file",
+    "mode": 420,
+    "bytes": 3329,
+    "sha256": "3061f8818b600429d757a788c20cac839082cc4f4688564b80875c757208497b"
+  },
+  {
+    "path": ".codex/skills/.system/create-statusline/references/statusline.d.ts",
+    "type": "file",
+    "mode": 420,
+    "bytes": 5391,
+    "sha256": "d0cd96502c569bec877f8f8fe0982cc60159d47c04299da1565b865be572d3f0"
   },
   {
     "path": ".codex/skills/.system/imagegen/LICENSE.txt",
@@ -5433,15 +5461,15 @@
     "path": ".codex/skills/.system/openai-docs/SKILL.md",
     "type": "file",
     "mode": 420,
-    "bytes": 5427,
-    "sha256": "0d504f05570556d2f5debd17ff5a7afd4ce23c7e9632f6397b21c3118ce15c89"
+    "bytes": 2652,
+    "sha256": "208bb19dcdfa7cdcae5e6766ff3fd6bf7268d235c12a426869c8151a33e5c3ab"
   },
   {
     "path": ".codex/skills/.system/openai-docs/agents/openai.yaml",
     "type": "file",
     "mode": 420,
-    "bytes": 360,
-    "sha256": "81017cc7a92065c55849ab1a6df2858618af826dfb2d79fafe415dbb764f3788"
+    "bytes": 356,
+    "sha256": "587edb9621b892b15e016bba8062328e96c7047decca934d1f2a5b963067c544"
   },
   {
     "path": ".codex/skills/.system/openai-docs/assets/openai-small.svg",
@@ -5713,8 +5741,15 @@
     "path": ".mozilla/firefox/0sk94q6p.default-release/prefs.js",
     "type": "file",
     "mode": 384,
-    "bytes": 37289,
-    "sha256": "4eb88bcbe675dd3904090f0383cd342dc7e8e60c4a90d8205567b673982981ee"
+    "bytes": 26572,
+    "sha256": "4f45dcb4975d014f2e2a8056da450427e4bb645aa53a99277b37cbcf6ab9874f"
+  },
+  {
+    "path": ".mozilla/firefox/0sk94q6p.default-release/user.js",
+    "type": "file",
+    "mode": 420,
+    "bytes": 55,
+    "sha256": "8fbae16d91c7ed40ec2f101e182d82a52f9f51414e78b1c16f69921f8160ab5b"
   },
   {
     "path": ".mozilla/firefox/0sk94q6p.default-release/extensions/YandexSearchExtension@io.librity.xpi",
@@ -5727,15 +5762,15 @@
     "path": ".mozilla/firefox/0sk94q6p.default-release/extensions/langpack-zh-CN@firefox.mozilla.org.xpi",
     "type": "file",
     "mode": 420,
-    "bytes": 550802,
-    "sha256": "adb59cb4d83c220dee6f64ca09f2ed833a5c03e7ded5d464ca2aa2de91422c83"
+    "bytes": 552912,
+    "sha256": "7c2047913c5ac676b2385ab5d4a4752629f31037461b8f76a14cf25ef8f87867"
   },
   {
     "path": ".mozilla/firefox/0sk94q6p.default-release/extensions/newtab@mozilla.org.xpi",
     "type": "file",
     "mode": 420,
-    "bytes": 4500511,
-    "sha256": "6f92ff848f8b0f7a5f0ea4302f32fddac44c08dbdc1d75c5b13ee8af2bb05419"
+    "bytes": 3751002,
+    "sha256": "f9062e953549f618059998051746c56aa84b7fa8a85c67bba4a6fc2f814a4a45"
   },
   {
     "path": ".mozilla/firefox/0sk94q6p.default-release/containers.json",
@@ -5768,19 +5803,19 @@
     "redacted": true
   },
   {
+    "path": ".dsh/settings.yaml.imported",
+    "type": "file",
+    "mode": 384,
+    "bytes": 151,
+    "sha256": "28ab17ae30a305c3f68e6d3feea0e12232acf4d1bc8b66089b04c7cd5d745ae7"
+  },
+  {
     "path": ".dsh/.credentials.yaml",
     "type": "file",
     "mode": 384,
     "bytes": 7,
     "sha256": "1433fd6a7e9050dd40925c4dfd3cea00624ed6570dc940307161215d809b2eed",
     "redacted": true
-  },
-  {
-    "path": ".dsh/settings.yaml.imported",
-    "type": "file",
-    "mode": 384,
-    "bytes": 151,
-    "sha256": "28ab17ae30a305c3f68e6d3feea0e12232acf4d1bc8b66089b04c7cd5d745ae7"
   },
   {
     "path": ".config/falkon/profiles/profiles.ini",

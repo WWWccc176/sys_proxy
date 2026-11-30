@@ -87,6 +87,7 @@ cef
 cfitsio
 chmlib
 chromaprint
+chrono-date
 cifs-utils
 cjson
 ckbcomp
@@ -168,6 +169,7 @@ f2fs-tools
 faac
 faad2
 fakeroot
+fast_float
 fastfetch
 fcitx5
 fcitx5-configtool
@@ -816,7 +818,6 @@ linux-firmware-radeon
 linux-firmware-realtek
 linux-firmware-ti
 linux-firmware-whence
-linux-headers
 linux73
 linux73-headers
 linux73-nvidia-open
@@ -864,6 +865,7 @@ manjaro-icons
 manjaro-keyring
 manjaro-pipewire
 manjaro-release
+manjaro-settings
 manjaro-settings-manager
 manjaro-settings-manager-notifier
 manjaro-system
@@ -974,6 +976,7 @@ openpmix
 openssh
 openssl
 openssl-1.1
+openssl-3
 openucx
 openvpn
 optipng
@@ -1247,6 +1250,7 @@ python-jupyter-core
 python-jupyter-events
 python-jupyterlab-server
 python-kiwisolver
+python-lazy-importer
 python-lxml
 python-lxml-html-clean
 python-markdown
@@ -1425,6 +1429,7 @@ shadow
 shared-mime-info
 simde
 simdjson
+simdutf
 singular
 slang
 slurp
@@ -1545,6 +1550,7 @@ upower
 usb_modeswitch
 usbmuxd
 usbutils
+utf8cpp
 uthash
 util-linux
 util-linux-libs

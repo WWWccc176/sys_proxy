@@ -140,9 +140,9 @@ manjaro-gstreamer
 manjaro-hello
 manjaro-pipewire
 manjaro-release
+manjaro-settings
 manjaro-settings-manager
 manjaro-settings-manager-notifier
-manjaro-system
 manjaro-xfce-minimal-settings
 manjaro-zsh-config
 matcha-gtk-theme
@@ -246,7 +246,6 @@ ttf-nerd-fonts-symbols-common
 tumbler
 typst
 typstyle
-udev-usb-sync
 udiskie
 udisks2
 unace

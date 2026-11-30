@@ -1,15 +1,12 @@
 ##
 ## Manjaro Linux custom mirrorlist
-## Generated on 2026-11-05 08:21
+## Generated on 2026-11-19 22:18
 ##
 ## Please use 'pacman-mirrors -id' To reset custom mirrorlist
 ## Please use 'pacman-mirrors -c all' To reset custom mirrorlist
 ## To remove custom config run  'pacman-mirrors -c all'
 ##
 
-## Country : China
-Server = https://mirror.nju.edu.cn/manjaro/unstable/$repo/$arch
-
-## Country : China
-Server = https://mirror.sjtu.edu.cn/manjaro/unstable/$repo/$arch
+## Country : Global
+Server = https://mirrors.manjaro.org/repo/unstable/$repo/$arch
 

@@ -59,6 +59,7 @@ cef
 cfitsio
 chmlib
 chromaprint
+chrono-date
 cifs-utils
 cjson
 ckbcomp
@@ -111,6 +112,7 @@ expat
 faac
 faad2
 fakeroot
+fast_float
 ffcall
 fflas-ffpack
 fftw
@@ -718,6 +720,7 @@ make
 manjaro-base-skel
 manjaro-icons
 manjaro-keyring
+manjaro-system
 marisa
 maxima
 maxima-ecl
@@ -782,6 +785,7 @@ openmpi
 openpmix
 openssl
 openssl-1.1
+openssl-3
 openucx
 openvpn
 optipng
@@ -1039,6 +1043,7 @@ python-jupyter-core
 python-jupyter-events
 python-jupyterlab-server
 python-kiwisolver
+python-lazy-importer
 python-lxml
 python-lxml-html-clean
 python-markdown
@@ -1199,6 +1204,7 @@ shadow
 shared-mime-info
 simde
 simdjson
+simdutf
 singular
 slang
 smbclient
@@ -1285,6 +1291,7 @@ unibilium
 unzip
 upower
 usbmuxd
+utf8cpp
 uthash
 util-linux
 util-linux-libs

@@ -1,6 +1,6 @@
-model = "gpt-6-astra"
+model = "gpt-6.2-astra"
 model_reasoning_effort = "ultra"
-service_tier = "default"
+service_tier = "priority"
 model_verbosity = "medium"
 [projects."/home/xxxxxx"]
 trust_level = "trusted"
@@ -77,9 +77,10 @@ BROWSER_USE_TINYSKY_ENABLED = "1"
 NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1027.51404"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/home/xxxxxx/.codex/plugins/cache/openai-bundled/browser/26.1027.51404/scripts/browser-service.mjs"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1117.31558"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/home/xxxxxx/.codex/plugins/cache/openai-bundled/browser/26.1117.31558/scripts/browser-service.mjs"}'
 CODEX_CLI_PATH = "/home/xxxxxx/.npm-global/bin/codex"
+NODE_REPL_LAZY_TRUSTED_WORKER = "0"
 
 [tui]
 screen_reader_detection_done = true

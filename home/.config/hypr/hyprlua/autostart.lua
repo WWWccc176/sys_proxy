@@ -3,7 +3,7 @@
 hl.on("hyprland.start", function()
     hl.exec_cmd("hypridle")
     hl.exec_cmd("awww-daemon")
-    hl.exec_cmd("$HOME/.config/waybar/local-fix/waybar")
+    hl.exec_cmd("/usr/bin/waybar")
     hl.exec_cmd("swaync")
     hl.exec_cmd("fcitx5 -d")
 

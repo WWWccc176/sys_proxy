@@ -6,7 +6,7 @@
     "uid": 0,
     "gid": 0,
     "bytes": 255,
-    "sha256": "c797aff4da17ebe9458ff3bfc64fb51771a95df5ddcd9f26a4249a988c262ff3"
+    "sha256": "5c2ccffdd90b5530b5215868d76bdb090879d6a7b1f816477f479a5b3c33f889"
   },
   {
     "path": "etc/anacrontab",
@@ -822,8 +822,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 10,
-    "sha256": "2c09b43e51de87a82ff5eeb1c599ce25800b8d34810f14044bf73644e9f7b742"
+    "bytes": 24,
+    "sha256": "ad0839e17c576634ee109cc4b4557667709a236e807b080f0f22efda4f4b45e6"
   },
   {
     "path": "etc/vdpau_wrapper.cfg",
@@ -903,8 +903,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 8138,
-    "sha256": "1574b6bd610de75488339911112c54fc2c31ffb7fbca92836898bbcf403c71d1"
+    "bytes": 8228,
+    "sha256": "3e7db3e97b8e9c32527e2b803ba08680a7648a93afabed85164ea54411c06755"
   },
   {
     "path": "etc/ImageMagick-7/quantization-table.xml",
@@ -1473,8 +1473,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 14556,
-    "sha256": "cc8dbf64793b64126f5543a98d7a7eb8cee05caa9661be5edca4a383f1a8187e"
+    "bytes": 15560,
+    "sha256": "5f6bdd8c5e6e3152909781df941277eb78ec8afc621d0028aca0af4c9fb2283c"
   },
   {
     "path": "etc/bluetooth/network.conf",
@@ -5096,8 +5096,8 @@
     "mode": 384,
     "uid": 0,
     "gid": 0,
-    "bytes": 34914,
-    "sha256": "22d539c042325c528220da93679b3604178cf89f775698324e08b0a7db0fd999"
+    "bytes": 34888,
+    "sha256": "20001089683aab37e311bdd4e739da28ce3c1d981d635e75f80cd3a6c92206da"
   },
   {
     "path": "etc/mihomo/github.mrs",
@@ -5105,8 +5105,8 @@
     "mode": 384,
     "uid": 0,
     "gid": 0,
-    "bytes": 832,
-    "sha256": "1ff37cbbd49e7962ac781014c400e2b292d09148c96791536b92c184837edf60"
+    "bytes": 890,
+    "sha256": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac"
   },
   {
     "path": "etc/mihomo/legacy.yaml",
@@ -5114,8 +5114,8 @@
     "mode": 384,
     "uid": 0,
     "gid": 0,
-    "bytes": 72752,
-    "sha256": "4be81efb7dd34b87e091963f92751295acf3be4c0027515e225d7ee9f2555d1d"
+    "bytes": 72882,
+    "sha256": "925e0c96e815c81ebb44251fc02e2e4cb096f10ea35f688e4e89da895b662a61"
   },
   {
     "path": "etc/mihomo/openai.mrs",
@@ -5141,8 +5141,8 @@
     "mode": 384,
     "uid": 0,
     "gid": 0,
-    "bytes": 508643,
-    "sha256": "a1bc613bc88d5c12b3fa39812896b4a872057bf46169d8dbf67be7eead49dd16"
+    "bytes": 507577,
+    "sha256": "54e3b065d95df93c98c6efed4ff820e077243e8090b25b4ab1b72a4cffb501f0"
   },
   {
     "path": "etc/mkinitcpio.d/linux73.preset",
@@ -5249,8 +5249,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 430,
-    "sha256": "030aa92442dc80615d2aa77cced092741396a3f3f30fe9bdf4159ad887fc88da"
+    "bytes": 345,
+    "sha256": "d543dca39ce8608ab28f267aa22c5c538ae8a57eeb050d2432a76af5b8415412"
   },
   {
     "path": "etc/pacman.d/mirrorlist.bak.2026-07-14-213336",
@@ -5850,8 +5850,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 5708,
-    "sha256": "e708a274e0c207999397bf5b29a6b8932487d74af2b473c7dab0608de618045c"
+    "bytes": 6391,
+    "sha256": "904c189511fe0c940203183d5d01d49643caaac99232552bdfdcf25d2a33b73f"
   },
   {
     "path": "etc/prrte/prte-default-hostfile",
@@ -6496,8 +6496,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 12377,
-    "sha256": "6e8104d891c4517af5e50d88a1cc09805a0b07937cf059c58725f0cf0a84f748"
+    "bytes": 12753,
+    "sha256": "354b8e8d5615539d7f82b81c5e552dcce1b0584837b5a82900f2763596f75d7b"
   },
   {
     "path": "etc/ssl/openssl.cnf.dist",
@@ -6505,8 +6505,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 12377,
-    "sha256": "6e8104d891c4517af5e50d88a1cc09805a0b07937cf059c58725f0cf0a84f748"
+    "bytes": 12753,
+    "sha256": "354b8e8d5615539d7f82b81c5e552dcce1b0584837b5a82900f2763596f75d7b"
   },
   {
     "path": "etc/ssl/misc/CA.pl",
@@ -6531,8 +6531,8 @@
     "mode": 493,
     "uid": 0,
     "gid": 0,
-    "bytes": 6746,
-    "sha256": "62c28ada663c36f34fcfb0ab260490c122ab6e2ab6ae81c9dd2a3b42175e5fe2"
+    "bytes": 6237,
+    "sha256": "130a3fd7ffd4d722f6ba5fa9222eaa5361b4699c2bc9c1c196680583fc28aa71"
   },
   {
     "path": "etc/sudoers.d/00-keep-proxy",
@@ -6728,6 +6728,14 @@
     "mode": 511
   },
   {
+    "path": "etc/systemd/system/dbus-org.freedesktop.oom1.service",
+    "type": "symlink",
+    "target": "/usr/lib/systemd/system/systemd-oomd.service",
+    "uid": 0,
+    "gid": 0,
+    "mode": 511
+  },
+  {
     "path": "etc/systemd/system/dbus-org.freedesktop.timesync1.service",
     "type": "symlink",
     "target": "/usr/lib/systemd/system/systemd-timesyncd.service",
@@ -6809,6 +6817,14 @@
     "mode": 511
   },
   {
+    "path": "etc/systemd/system/multi-user.target.wants/iw-set-regdomain.path",
+    "type": "symlink",
+    "target": "/usr/lib/systemd/system/iw-set-regdomain.path",
+    "uid": 0,
+    "gid": 0,
+    "mode": 511
+  },
+  {
     "path": "etc/systemd/system/multi-user.target.wants/mihomo.service",
     "type": "symlink",
     "target": "/etc/systemd/system/mihomo.service",
@@ -6820,6 +6836,14 @@
     "path": "etc/systemd/system/multi-user.target.wants/remote-fs.target",
     "type": "symlink",
     "target": "/usr/lib/systemd/system/remote-fs.target",
+    "uid": 0,
+    "gid": 0,
+    "mode": 511
+  },
+  {
+    "path": "etc/systemd/system/multi-user.target.wants/systemd-oomd.service",
+    "type": "symlink",
+    "target": "/usr/lib/systemd/system/systemd-oomd.service",
     "uid": 0,
     "gid": 0,
     "mode": 511
@@ -6844,6 +6868,14 @@
     "path": "etc/systemd/system/sockets.target.wants/avahi-daemon.socket",
     "type": "symlink",
     "target": "/usr/lib/systemd/system/avahi-daemon.socket",
+    "uid": 0,
+    "gid": 0,
+    "mode": 511
+  },
+  {
+    "path": "etc/systemd/system/sockets.target.wants/systemd-oomd.socket",
+    "type": "symlink",
+    "target": "/usr/lib/systemd/system/systemd-oomd.socket",
     "uid": 0,
     "gid": 0,
     "mode": 511
@@ -7238,8 +7270,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 3814,
-    "sha256": "8f821abc8d8e6984c52461a35aeeec83ca95acdc48e811f2bc7f0febf72ccc41"
+    "bytes": 4000,
+    "sha256": "ea7e8fc3b779970b9b5a86da8d2e234a9d42ffdc82753ae4dcfe3b2783d3186c"
   },
   {
     "path": "etc/udisks2/udisks2.conf",
@@ -7786,8 +7818,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 6750,
-    "sha256": "32913f716640c3c855dd9128dcf2e5275ab1339ec404c216909c60198d529257"
+    "bytes": 7423,
+    "sha256": "94dc699dfc578e6acaf8139301f80cbf03cb68326a5880b92565973b6e6afe67"
   },
   {
     "path": "etc/xdg/waybar/style.css",
@@ -7795,8 +7827,8 @@
     "mode": 420,
     "uid": 0,
     "gid": 0,
-    "bytes": 5346,
-    "sha256": "c6017d8e786b82767f4ae25b482509b1f9aecc1649b5615027052bd06bc88eef"
+    "bytes": 5408,
+    "sha256": "4745120dc99946bb220171baec3eedcb3b836f900c33c1037527da520001408b"
   },
   {
     "path": "etc/xdg/xfce4/Xft.xrdb",

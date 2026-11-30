@@ -4,6 +4,6 @@
     "-Qdtq"
   ],
   "returncode": 0,
-  "stdout": "dkms\ngcc15\nhyprwayland-scanner\npython-decorator\nsimde\nuthash\n",
+  "stdout": "chrono-date\ndkms\nfast_float\ngcc15\ngranite7\nhyprwayland-scanner\npython-decorator\nsimde\nutf8cpp\nuthash\n",
   "stderr": ""
 }

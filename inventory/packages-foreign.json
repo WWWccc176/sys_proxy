@@ -4,6 +4,6 @@
     "-Qqm"
   ],
   "returncode": 0,
-  "stdout": "catppuccin-cursors-mocha\ncatppuccin-gtk-theme-mocha\ncodex-desktop\nlinux-headers\nwechat-bin\n",
+  "stdout": "catppuccin-cursors-mocha\ncatppuccin-gtk-theme-mocha\ncodex-desktop\nudev-usb-sync\nwechat-bin\n",
   "stderr": ""
 }

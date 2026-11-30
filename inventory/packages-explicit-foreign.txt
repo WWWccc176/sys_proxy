@@ -1,5 +1,5 @@
 catppuccin-cursors-mocha
 catppuccin-gtk-theme-mocha
 codex-desktop
-linux-headers
+udev-usb-sync
 wechat-bin
