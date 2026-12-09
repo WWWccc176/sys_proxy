@@ -19,6 +19,7 @@ import tempfile
 import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
+from redact import redact_tree, audit as audit_redacted
 
 REPO = Path(__file__).resolve().parents[1]
 HOME = Path.home()
@@ -54,23 +55,11 @@ def due(last_month, now):
     return last_month != now.strftime("%Y-%m")
 
 
-def require_private():
+def require_destination():
     remote = git("remote", "get-url", "origin", capture_output=True).stdout.strip()
-    if remote != POLICY["remote"]:
-        raise RuntimeError("Origin changed; refusing to upload sensitive configuration to a different destination")
+    if not remote or "xxxxxx" in remote:
+        raise RuntimeError("Configure the local origin remote before publishing")
     git("ls-remote", "origin", stdout=subprocess.DEVNULL, timeout=35)
-    # A successful authenticated SSH read plus unauthenticated API 404 verifies a private repo.
-    request = urllib.request.Request("https://api.github.com/repos/" + POLICY["repository"],
-                                     headers={"Accept": "application/vnd.github+json", "User-Agent": "sys-proxy-snapshot"})
-    try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            info = json.load(response)
-        if not info.get("private", False):
-            raise RuntimeError("Repository is PUBLIC. Refusing to upload plaintext configuration")
-    except urllib.error.HTTPError as error:
-        if error.code != 404:
-            raise RuntimeError("Cannot verify repository privacy (HTTP " + str(error.code) + ")") from None
-        error.close()
 
 
 def capture_home(stage):
@@ -262,6 +251,7 @@ def capture(now, privilege_tool="sudo"):
             subprocess.run([privilege_tool, str(HELPER)], check=True, stdout=output, timeout=180)
         unpack_system(archive, stage); archive.unlink()
         capture_home(stage); collect_inventory(stage)
+        redact_tree(stage)
         for name in ("home", "system", "inventory", "metadata"):
             target = REPO / name
             if target.exists(): shutil.rmtree(target)
@@ -273,6 +263,7 @@ def capture(now, privilege_tool="sudo"):
 
 
 def audit():
+    audit_redacted(REPO)
     for root in (REPO / "home", REPO / "system"):
         for p in root.rglob("*"):
             if p.is_symlink() or not p.is_file(): continue
@@ -284,7 +275,7 @@ def audit():
 
 
 def publish(pending):
-    require_private(); audit()
+    require_destination(); audit()
     git("push", "--atomic", "origin", pending['commit']+":refs/heads/main", "refs/tags/" + pending["version"], timeout=POLICY.get('push_timeout_seconds',900))
     json_write(STATE / "state.json", {"month": pending["month"], "version": pending["version"], "commit": pending["commit"], "pushed_at": current_date().isoformat()})
     (STATE / 'pending' / (pending['version']+'.json')).unlink(missing_ok=True)

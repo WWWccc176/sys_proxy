@@ -3,6 +3,7 @@
 from datetime import datetime, timezone
 import importlib.util
 import io
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -11,6 +12,7 @@ import tempfile
 import unittest
 from unittest import mock
 import urllib.error
+import redact
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -21,6 +23,40 @@ snapshot=load('snapshot');restore=load('restore')
 
 
 class SnapshotChecks(unittest.TestCase):
+    def test_redaction_preserves_boolean_configuration_and_code(self):
+        redactor=redact.Redactor(['False','True','None'])
+        self.assertEqual(redactor.text('return False; value = True; default = None'),
+                         'return False; value = True; default = None')
+
+    def test_redaction_covers_credentials_paths_and_hashes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            folder=root/'system/etc/NetworkManager/system-connections'
+            folder.mkdir(parents=True)
+            records=[]
+            for name in ('NetworkOne','NetworkTwo'):
+                path=folder/(name+'.nmconnection')
+                data=f'[connection]\nid={name}\n[wifi]\nssid={name}\n[wifi-security]\npsk=example-'+'passphrase\n'
+                path.write_text(data)
+                records.append({'path':str(path.relative_to(root/'system')),'type':'file','mode':384,'sha256':'old'})
+            metadata=root/'metadata';metadata.mkdir()
+            (metadata/'system-files.json').write_text(json.dumps(records))
+            redact.redact_tree(root)
+            redact.audit(root)
+            records=json.loads((metadata/'system-files.json').read_text())
+            self.assertEqual(len({record['path'] for record in records}),2)
+            for record in records:
+                path=root/'system'/record['path']
+                self.assertIn('xxxxxx',path.name)
+                self.assertIn('psk=xxxxxx',path.read_text())
+                self.assertEqual(record['sha256'],hashlib.sha256(path.read_bytes()).hexdigest())
+
+    def test_opaque_credentials_and_binary_identifiers_are_redacted(self):
+        redactor=redact.Redactor(['private-person'])
+        self.assertEqual(redactor.data('home/.dsh/.credentials.yaml',b'arbitrary secret data'),b'xxxxxx\n')
+        self.assertEqual(redactor.data('home/application.bin',b'\xff\0private-person'),b'xxxxxx\n')
+        self.assertEqual(redactor.text('User=private-person'), 'User=xxxxxx')
+
     def test_monthly_and_year_boundaries(self):
         self.assertFalse(snapshot.due('2026-11',datetime(2026,11,30)))
         self.assertTrue(snapshot.due('2026-11',datetime(2026,12,1)))
@@ -37,7 +73,7 @@ class SnapshotChecks(unittest.TestCase):
             state=Path(d);(state/'state.json').write_text('{"month":"2026-10"}')
             pending={'month':'2026-11','version':'2026-11-07','commit':'a'*40}
             (state/'pending.json').write_text(json.dumps(pending))
-            with mock.patch.object(snapshot,'STATE',state),mock.patch.object(snapshot,'require_private'),mock.patch.object(snapshot,'audit'),mock.patch.object(snapshot,'git',side_effect=subprocess.CalledProcessError(1,['git','push'])):
+            with mock.patch.object(snapshot,'STATE',state),mock.patch.object(snapshot,'require_destination'),mock.patch.object(snapshot,'audit'),mock.patch.object(snapshot,'git',side_effect=subprocess.CalledProcessError(1,['git','push'])):
                 with self.assertRaises(subprocess.CalledProcessError):snapshot.publish(pending)
             self.assertTrue((state/'pending.json').exists())
             self.assertEqual(json.loads((state/'state.json').read_text())['month'],'2026-10')
@@ -46,7 +82,7 @@ class SnapshotChecks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             state=Path(d);pending={'month':'2026-11','version':'2026-11-07','commit':'a'*40}
             (state/'pending.json').write_text(json.dumps(pending))
-            with mock.patch.object(snapshot,'STATE',state),mock.patch.object(snapshot,'require_private'),mock.patch.object(snapshot,'audit'),mock.patch.object(snapshot,'git') as git:
+            with mock.patch.object(snapshot,'STATE',state),mock.patch.object(snapshot,'require_destination'),mock.patch.object(snapshot,'audit'),mock.patch.object(snapshot,'git') as git:
                 snapshot.publish(pending)
             self.assertIn('--atomic',git.call_args.args)
             self.assertEqual(git.call_args.kwargs['timeout'],snapshot.POLICY.get('push_timeout_seconds',900))
@@ -54,18 +90,15 @@ class SnapshotChecks(unittest.TestCase):
             self.assertFalse((state/'pending.json').exists())
             self.assertEqual(json.loads((state/'state.json').read_text())['month'],'2026-11')
 
-    def test_public_repository_blocks_upload(self):
-        remote=mock.Mock(stdout=snapshot.POLICY['remote']+'\n')
-        response=io.BytesIO(b'{"private":false}')
-        with mock.patch.object(snapshot,'git',return_value=remote),mock.patch.object(snapshot.urllib.request,'urlopen',return_value=response):
-            with self.assertRaisesRegex(RuntimeError,'PUBLIC'):snapshot.require_private()
-
-    def test_private_requires_authenticated_ssh_and_api_404(self):
-        remote=mock.Mock(stdout=snapshot.POLICY['remote']+'\n')
-        error=urllib.error.HTTPError('https://api.github.com/',404,'Not Found',{},None)
-        with mock.patch.object(snapshot,'git',return_value=remote) as git,mock.patch.object(snapshot.urllib.request,'urlopen',side_effect=error):snapshot.require_private()
-        error.close()
+    def test_destination_comes_from_local_git_remote(self):
+        remote=mock.Mock(stdout='git@github.com:example/config.git\n')
+        with mock.patch.object(snapshot,'git',return_value=remote) as git:
+            snapshot.require_destination()
         self.assertEqual(git.call_count,2)
+
+    def test_placeholder_remote_blocks_upload(self):
+        with mock.patch.object(snapshot,'git',return_value=mock.Mock(stdout='git@github.com:xxxxxx/config.git')):
+            with self.assertRaises(RuntimeError):snapshot.require_destination()
 
     def test_archive_cannot_escape_or_traverse_links(self):
         for attack in ('../escape','link'):

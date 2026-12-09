@@ -9,7 +9,6 @@ chmod 755 "$repo/scripts/snapshot.py" "$repo/scripts/restore.py"
 mkdir -p "$HOME/.local/bin" "$HOME/.local/state/sys-proxy"
 chmod 700 "$HOME/.local/state/sys-proxy"
 ln -sfn "$repo/scripts/snapshot.py" "$HOME/.local/bin/sys-proxy-sync"
-git -C "$repo" remote set-url origin git@github.com:xxxxxx/sys_proxy.git
 git -C "$repo" config core.sshCommand 'ssh -F /dev/null -o BatchMode=yes -o StrictHostKeyChecking=yes -o HostName=ssh.github.com -o Port=443 -o HostKeyAlias=github.com -o ConnectTimeout=10'
 python3 - <<'PY'
 from datetime import datetime
