@@ -3,8 +3,8 @@
     "path": ".zshrc",
     "type": "file",
     "mode": 420,
-    "bytes": 29088,
-    "sha256": "04b4c3d4afa94e96a7ef964f14030e03045ac9d152df018e2a9772864c07160a"
+    "bytes": 19700,
+    "sha256": "0a382e13f987c746aed84058a5832c621028bbad85bb946293db12139e8fa844"
   },
   {
     "path": ".zshenv",

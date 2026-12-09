@@ -382,245 +382,48 @@ _up_language_toolchains() {
     return "$language_failed"
 }
 
-# Update the existing CLI installation and TUI profiles without adding extra profiles.
+# Update the official DeepSeek Harness and Codex CLI releases.
 _up_ai_cli() {
     command python3 - "$1" <<'PY'
-from contextlib import ExitStack
-import fcntl
 import json
 import os
 from pathlib import Path
-import re
-import shutil
-import signal
 import subprocess
 import sys
-import tempfile
-import yaml
-
-def interrupted(signum, frame):
-    raise SystemExit(128 + signum)
-
-signal.signal(signal.SIGTERM, interrupted)
-signal.signal(signal.SIGINT, interrupted)
 
 work = Path(sys.argv[1])
-global_prefix = Path.home() / ".npm-global"
-dsh_home = Path(os.environ.get("DSH_HOME", str(Path.home() / ".dsh")))
+prefix = Path.home() / ".npm-global"
 env = dict(os.environ, npm_config_cache=str(work / "npm-cache"),
+           npm_config_registry="https://registry.npmjs.org",
            npm_config_audit="false", npm_config_fund="false",
+           npm_config_fetch_timeout="30000",
            npm_package_config_node_gyp_devdir=str(work / "node-gyp"),
            XDG_CACHE_HOME=str(work / "xdg-cache"),
            XDG_STATE_HOME=str(work / "xdg-state"))
-dsh_package = "@deepseek-ai/dsh"
-tui_package = "@deepseek-harness-tui/dsh-tui"
-global_modules = global_prefix / "lib/node_modules"
-registry = "https://registry.npmjs.org"
-registry_arg = f"--registry={registry}"
-
-def read_json(path):
-    return json.loads(path.read_text())
-
-def version_key(version):
-    match = re.fullmatch(
-        r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)"
-        r"(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?"
-        r"(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?", version)
-    if not match:
-        return None
-    prerelease = match.group(4)
-    parts = prerelease.split(".") if prerelease else []
-    if any(part.isdigit() and len(part) > 1 and part.startswith("0") for part in parts):
-        return None
-    return (*map(int, match.group(1, 2, 3)), prerelease is None,
-            tuple((0, int(part)) if part.isdigit() else (1, part) for part in parts))
-
-def npm_latest(package):
-    # The version endpoint avoids fetching the full publication history.
-    url = f"{registry}/{package.replace('/', '%2f')}/latest"
-    manifest = json.loads(subprocess.check_output(
-        ["curl", "--fail", "--silent", "--show-error", "--connect-timeout", "10",
-         "--max-time", "20", "--retry", "2", "--retry-all-errors", url],
-        env=env, text=True))
-    if manifest.get("name") != package:
-        raise RuntimeError(f"Unexpected npm latest manifest for {package}")
-    return manifest
-
-def latest(package):
-    version = npm_latest(package)["version"]
-    key = version_key(version) if isinstance(version, str) else None
-    if key is None or (package == "@openai/codex" and not key[3]):
-        raise RuntimeError(f"Invalid or unsupported npm latest version for {package}: {version!r}")
-    return version
-
-def already_current(package, manifest, version):
-    if not manifest.exists():
-        return False
-    installed = read_json(manifest)["version"]
-    installed_key = version_key(installed)
-    if installed_key is None:
-        raise RuntimeError(f"Cannot compare installed {package} version {installed!r}")
-    if package == "@openai/codex" and not installed_key[3]:
-        return False
-    if installed_key < version_key(version):
-        return False
-    if installed_key > version_key(version):
-        print(f":::: {package} {installed}: keeping newer installed version (available {version}) ::::", flush=True)
-    else:
-        print(f":::: {package} {installed}: already up to date ::::", flush=True)
-    return True
-
-def install_global(package, version, prefix):
-    print(f":::: Updating {package} to {version} ::::", flush=True)
-    args = ["npm", "install", "--global", "--prefix", str(prefix), f"{package}@{version}", registry_arg]
-    if package == dsh_package:
-        args.append("--allow-scripts=@deepseek-ai/dsh-subprocess-local,koffi,node-pty,protobufjs,@google/genai")
-    args.append("--verbose")
-    subprocess.run(args, env=env, check=True)
-
-def update_global(package):
-    version = latest(package)
-    manifest = global_modules / package / "package.json"
-    if not already_current(package, manifest, version):
-        install_global(package, version, global_prefix)
-
-def check_dsh_pair(runtime, version, manifest):
-    checker = runtime / "node_modules/@deepseek-ai/dsh-app-boot/lib/index.js"
-    js = '''
-import { readFileSync } from "node:fs";
-import { pathToFileURL } from "node:url";
-const { evaluatePluginCompatibility } = await import(pathToFileURL(process.argv[1]));
-const manifest = JSON.parse(readFileSync(0, "utf8"));
-const issue = evaluatePluginCompatibility(manifest, {}, process.argv[2]);
-console.log(JSON.stringify(Object.keys(issue?.requirements ?? {})));
-'''
-    unmet = json.loads(subprocess.check_output(
-        ["node", "--input-type=module", "-e", js, str(checker), version],
-        input=json.dumps(manifest), text=True, env=env))
-    if unmet:
-        raise RuntimeError(f"Registry latest pair is incompatible: dsh {version} and "
-                           f"{manifest['name']} {manifest['version']} ({len(unmet)} unmet requirements); "
-                           "waiting for matching releases")
-
-def stage_tui(profile, version, stage):
-    print(f":::: Updating DeepSeek TUI ({profile.name}) to {version} ::::", flush=True)
-    previous_modules = profile / "node_modules/.modules.yaml"
-    original_store = (yaml.safe_load(previous_modules.read_text())["storeDir"] if previous_modules.is_file()
-                      else subprocess.check_output(["pnpm", "--dir", str(profile), "store", "path"],
-                                                   env=os.environ, text=True).strip())
-    add_help = subprocess.check_output(["pnpm", "add", "--help"], env=env, text=True)
-    verbose_args = (["--verbose"] if "--verbose" in add_help
-                    else ["--reporter=append-only", "--loglevel=debug"])
-    state_dir = str(work / "pnpm-state")
-    state_args = (["--state-dir", state_dir] if "--state-dir" in add_help
-                  else ["--config.state-dir=" + state_dir])
-    stage.mkdir()
-    for filename in ("package.json", "pnpm-lock.yaml", "pnpm-workspace.yaml", ".npmrc", ".pnpmfile.cjs"):
-        source = profile / filename
-        if source.is_file():
-            shutil.copy2(source, stage / filename)
-    args = ["pnpm", "--dir", str(stage), "add", f"{tui_package}@{version}",
-            "--save-exact", "--ignore-workspace-root-check", registry_arg,
-            "--store-dir", str(work / "pnpm-store"), *state_args,
-            "--config.package-import-method=copy", "--config.enable-global-virtual-store=false", *verbose_args]
-    subprocess.run(args, env=env, check=True)
-    if read_json(stage / "node_modules" / tui_package / "package.json")["version"] != version:
-        raise RuntimeError("TUI release changed during update; run up again")
-    modules = stage / "node_modules/.modules.yaml"
-    metadata = yaml.safe_load(modules.read_text())
-    metadata["storeDir"] = original_store
-    modules.write_text(json.dumps(metadata, indent=2) + "\n")
-    # Runtime files are copies; keep pnpm metadata pointing to the existing profile/store.
-    for filename in (".modules.yaml", ".pnpm-workspace-state-v1.json", ".package-map.json"):
-        path = stage / "node_modules" / filename
-        if path.is_file():
-            path.write_text(path.read_text().replace(str(stage), str(profile)))
-
-def activate_pair(files):
-    changed = []
-    try:
-        for source, destination, backup in files:
-            existed = os.path.lexists(destination)
-            changed.append((source, destination, backup, existed))
-            if existed:
-                destination.rename(backup)
-            source.rename(destination)
-    except BaseException:
-        for source, destination, backup, existed in reversed(changed):
-            if existed and not os.path.lexists(backup):
-                continue
-            if not os.path.lexists(source) and os.path.lexists(destination):
-                destination.rename(source)
-            if existed:
-                backup.rename(destination)
-        raise
-
-def update_deepseek(profile):
-    dsh_version = latest(dsh_package)
-    tui_release = npm_latest(tui_package)
-    tui_version = tui_release["version"]
-    if not isinstance(tui_version, str) or version_key(tui_version) is None:
-        raise RuntimeError("Unexpected DeepSeek TUI release metadata")
-
-    runtime = global_modules / dsh_package
-    tui_manifest = profile / "node_modules" / tui_package / "package.json"
-    needs_dsh = not (runtime / "package.json").is_file() or read_json(runtime / "package.json")["version"] != dsh_version
-    needs_tui = not tui_manifest.is_file() or read_json(tui_manifest)["version"] != tui_version
-    candidate = tui_release if needs_tui else read_json(tui_manifest)
-    if (runtime / "package.json").is_file():
-        check_dsh_pair(runtime, dsh_version, candidate)
-
-    # Prepare both releases on the target filesystems before replacing either one.
-    with ExitStack() as staging:
-        files = []
-        staged_runtime = runtime
-        if needs_dsh:
-            stage = Path(staging.enter_context(tempfile.TemporaryDirectory(prefix=".up-dsh-", dir=global_prefix)))
-            install_global(dsh_package, dsh_version, stage)
-            staged_runtime = stage / "lib/node_modules" / dsh_package
-            launcher = stage / "bin/dsh"
-            if subprocess.check_output([str(launcher), "--version"], env=env, text=True).strip() != dsh_version:
-                raise RuntimeError("Staged DeepSeek Harness did not report the selected version")
-            runtime.parent.mkdir(parents=True, exist_ok=True)
-            files.extend([(staged_runtime, runtime, stage / "previous-dsh"),
-                          (launcher, global_prefix / "bin/dsh", stage / "previous-launcher")])
-        if needs_tui:
-            root = Path(staging.enter_context(tempfile.TemporaryDirectory(prefix=f".up-{profile.name}-", dir=profile.parent)))
-            stage = root / "stage"
-            stage_tui(profile, tui_version, stage)
-            candidate = read_json(stage / "node_modules" / tui_package / "package.json")
-            backup = root / "previous"
-            backup.mkdir()
-            files.extend((stage / name, profile / name, backup / name)
-                         for name in ("node_modules", "package.json", "pnpm-lock.yaml"))
-        if files:
-            check_dsh_pair(staged_runtime, dsh_version, candidate)
-            activate_pair(files)
-    for package, version, updated in ((dsh_package, dsh_version, needs_dsh),
-                                      (f"DeepSeek TUI ({profile.name})", tui_version, needs_tui)):
-        print(f":::: {package} {version}: {'updated' if updated else 'already up to date'} ::::", flush=True)
-
 failed = False
-try:
-    update_global("@openai/codex")
-except Exception as error:
-    print(f":::: @openai/codex update failed: {error} ::::", file=sys.stderr, flush=True)
-    failed = True
-profile = dsh_home / "profiles/dsh-tui"
-try:
-    manifest = profile / "package.json"
-    if manifest.is_file() and tui_package in read_json(manifest).get("dependencies", {}):
-        lock = os.open(profile, os.O_RDONLY)
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX)
-            update_deepseek(profile)
-        finally:
-            os.close(lock)
-    else:
-        update_global(dsh_package)
-except Exception as error:
-    print(f":::: DeepSeek update failed: {error} ::::", file=sys.stderr, flush=True)
-    failed = True
+for package, field in (("@openai/codex", "version"), ("@deepseek-ai/dsh", "versions")):
+    try:
+        release = json.loads(subprocess.check_output(
+            ["npm", "view", package, field, "--json", "--prefer-online"], env=env, text=True))
+        # npm returns published versions in semantic-version order.
+        version = release[-1] if isinstance(release, list) else release
+        manifest = prefix / "lib/node_modules" / package / "package.json"
+        installed = json.loads(manifest.read_text())["version"] if manifest.is_file() else None
+        if installed == version:
+            print(f":::: {package} {version}: already up to date ::::", flush=True)
+            continue
+        print(f":::: Updating {package} to {version} ::::", flush=True)
+        args = ["npm", "install", "--global", "--prefix", str(prefix), f"{package}@{version}"]
+        if package == "@deepseek-ai/dsh":
+            args.append("--allow-scripts=@deepseek-ai/dsh-subprocess-local,koffi,node-pty,protobufjs,@google/genai")
+        subprocess.run(args, env=env, check=True)
+        if json.loads(manifest.read_text())["version"] != version:
+            raise RuntimeError("Installed version does not match the selected release")
+        subprocess.run(["npm", "ls", "--prefix", str(manifest.parent), "--omit=dev", "--depth=0"],
+                       env=env, check=True, stdout=subprocess.DEVNULL)
+    except Exception as error:
+        print(f":::: {package} update failed: {error} ::::", file=sys.stderr, flush=True)
+        failed = True
 sys.exit(int(failed))
 PY
 }
@@ -649,17 +452,12 @@ function up() (
     echo -e "\n\033[1;34m:: Upgrading AUR packages with yay\033[0m"
     yay -Sua --devel --cachedir "$up_tmp/pacman" --builddir "$up_tmp/yay-build" --cleanafter || up_failed=1
 
-    echo -e "\n\033[1;34m:: Updating Mihomo subscriptions, rules and dashboard (core via pacman)\033[0m"
-    "$HOME/.local/bin/mihomo-manager" update || up_failed=1
-
     echo -e "\n\033[1;34m:: Updating Rust, Koka and Zig toolchains\033[0m"
     _up_language_toolchains || up_failed=1
-    echo -e "\n\033[1;34m:::: Updating DeepSeek Harness TUI/web and Codex TUI ::::\033[0m"
+    echo -e "\n\033[1;34m:::: Updating DeepSeek Harness and Codex TUI ::::\033[0m"
     _up_ai_cli "$up_tmp" || up_failed=1
 
-    if (( up_failed )); then
-        print -u2 -r -- ":: Some updates failed; check the messages above."
-    else
+    if (( ! up_failed )); then
         echo -e "\n\033[1;32m:: System upgrade finished.\033[0m"
     fi
     return "$up_failed"
